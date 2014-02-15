@@ -1,5 +1,6 @@
 Welcome to the Godot Engine wiki!
-At the moment documentation for Godot is been migrating from http://www.godotengine.org/wiki/
+
+At the moment documentation for Godot is been migrated from http://www.godotengine.org/wiki/
 
 # Introduction
 
