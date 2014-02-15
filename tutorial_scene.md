@@ -2,7 +2,7 @@
 
 ### Introduction
 
-{{ :chef.png?nolink|}}
+![](chef.png)
 
 Imagine for a second that you are not a game developer anymore. Instead, You are a chef! Change your hipster outfit for a toque and a double breasted jacket. Now, instead of making games, you create new and delicious recipes for your guests. 
 
@@ -28,7 +28,7 @@ But let's go to the basics. A node is a basic element for creating a game, it ha
 *  Can be added other nodes as children.
 
 
-{{ ::tree.png?nolink|}}
+![](tree.png)
 The last one is very important. Nodes can have other nodes as children. When arranged in this way, the nodes become a *tree*. 
 
 In Godot, the ability to arrange nodes in this way creates a powerful tool for organizing the projects. Since different nodes have different functions, combining them allows to create more complex functions.
@@ -37,7 +37,7 @@ This is probably not clear yet and it makes little sense, but everything will cl
 
 ### Scenes
 
-{{ ::scene.png?nolink|}}
+![](scene.png)
 
 Now that the existence of nodes has been defined, the next logical step is to explain what a Scene is.
 A scene is composed of a group of nodes organized hierarchically (in tree fashion). It has the following properties:
@@ -60,60 +60,60 @@ Theory is boring, so let's change subject and go practical. Following a long tra
 
 When godot executable is run outside a project, the Project Manager appears. This helps developers manage their projects.
 
-{{ ::newproject.png?nolink |}}
+![](newproject.png)
 
 To create a new project, the "New Project" option must be used. Choose and create a path for the project and specify the project name:
 
-{{ ::newproj.png?nolink |}}
+![](newproj.png)
 
 ### Editor
 
 Once the "New Project" is created, the next step is opening it. This will open the Godot editor. Here is how the editor looks when freshly opened:
 
-{{ ::editor.png?nolink |}}
+![](editor.png)
 
 
 As mentioned before, making games in Godot feels like being in a kitchen, so let's open the refrigerator and add some fresh nodes to the project. We'll begin with a Hello World! To do this, the "New Node" button must be pressed:
 
-{{ ::newnode.png?nolink |}}
+![](newnode.png)
 
 
 This will open the Create Node dialog, showing the long list of nodes that can be created:
 
-{{ ::createnode.png?nolink |}}
+![](createnode.png)
 
 From there, select the "Label" node first. Searching for it is probably the quickest way:
 
-{{ ::nodesearch.png?nolink |}}
+![](nodesearch.png)
  
 And finally, create the Label! A lot happens when Create is pressed:
 
-{{ ::addedlabel.png?nolink |}}
+![](addedlabel.png)
 
 First of all, the scene is changed to the 2D editor (because Label is a 2D Node type), and the Label appears, selected, at the top left corner of the viewport.
 The node appears in the scene tree editor (box in the top right corner), and the label properties apear in the Inspector (box in the bottom right corner).
 
 The next step, will be to change the "Text" Property of the label, let change it to "Hello, World!":
 
-{{ :hw.png?nolink |}}
+![](hw.png)
 
 Ok, everything's ready to run the scene! Press the PLAY SCENE Button on the top bar (or hit F6):
 
-{{ ::playscene.png?nolink |}}
+![](playscene.png)
 
 Aaaand.. Oops.
 
-{{ ::neversaved.png?nolink |}}
+![](neversaved.png)
 
 Scenes need to be saved to be run, so save the scene to something like hello.scn in Scene -> Save:
 
-{{ ::savescene.png?nolink |}}
+![](savescene.png)
  
 And here's when something funny happens. The file dialog is a special file dialog, and only allows to save inside the project. %%The project root is "res://" which means "resource path. This means that files can only be saved inside the project. For the future, when doing file operations in Godot, remember that "res://" is the resource path, and no matter the platform or install location, it is the way to locate where resource files are from inside the game.%%
 
 After saving the scene and pressing run scene again, the "Hello, World!" demo should finally execute:
 
-{{ ::helloworld.png?nolink |}}
+![](helloworld.png)
 
 Success!!
 
@@ -127,7 +127,7 @@ To access that dialog, simply go to Scene -> Project Settings.
 
 Once the window opens, the task will be to select a main scene. This can be done easily by changing the application/main_scene property and selecting 'hello.scn'.
 
-{{ ::main_scene.png?nolink |}}
+![](main_scene.png)
 
 With this change, pressing the regular Play button (or F5) will run the project, no matter which scene is being edited.
 
