@@ -1,5 +1,3 @@
-# Singletons (AutoLoad)
-
 ### Introduction
 
 Scene Singletons are very useful things, as they represent a very common use case, but it's not clear at the begining where their value is.
