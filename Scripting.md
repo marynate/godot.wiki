@@ -1,5 +1,3 @@
-# Scripting
-
 ### Introduction
 
 Much has been said about tools that allow users to create video games without programming. It's been a dream for many independent developers to create games without learning how to code. This need has been around for a long time, even inside companies, where game designers wish to have more control of the game flow.
