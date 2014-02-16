@@ -1,4 +1,3 @@
-<!-- title: New Title -->
 
 ### Introduction
 
