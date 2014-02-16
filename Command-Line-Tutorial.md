@@ -58,21 +58,22 @@ When a specific scene needs to be tested, pass that scene to the command line.
 
 Catching errors in the command line can be a difficult task because they just fly by. For this, a command line debugger is provided by adding '-d'. It works for both running the game or a simple scene.
 
-	
-	user@host:~/newgame$ godot -d
+```
+user@host:~/newgame$ godot -d
+```
 
-
-	
-	user@host:~/newgame$ godot -d scene.xml
-
+```
+user@host:~/newgame$ godot -d scene.xml
+```
 
 ### Exporting
 
 Exporting the project from the command line is also supported. This is specially useful for continuous integration setups. The version of Godot that is headless (no video) is ideal for this.
 
-	
-	user@host:~/newgame$ godot -export Windows /var/builds/project.exe
-	user@host:~/newgame$ godot -export Android /var/builds/project.apk
+```
+user@host:~/newgame$ godot -export Windows /var/builds/project.exe
+user@host:~/newgame$ godot -export Android /var/builds/project.apk
+```
 
 
 
