@@ -1,6 +1,6 @@
 Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
 
-_At the moment documentation for Godot is been migrated from http://www.godotengine.org/wiki/_
+_At the moment documentation for Godot are migrated from http://www.godotengine.org/wiki/_
 
 ## Quick Jumps
 
