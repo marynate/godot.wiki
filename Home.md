@@ -4,7 +4,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ## Quick Jumps
 
-| [FAQ](faq)| [Download](#download) | [Tutorials](#tutorials) | [Scripts](scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
+| [FAQ](faq)| [Download](#download) | [Tutorials](#tutorials) |  [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) | [Scripts](scripts) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ***
@@ -44,7 +44,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 ####  Basic (Step by Step)
 
  1.  [ Scenes and Nodes](Scenes and Nodes)
- 2.  [Scripting](tutorial_scripting)
+ 2.  [Scripting](Scripting)
  3.  [Scripting (Continued)](tutorial_scripting_2)
  4.  [Creating a 2D Game](tutorial_2d)
  5.  [GUI Introduction](tutorial_gui)
