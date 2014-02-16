@@ -1,4 +1,3 @@
-# Scenes and Nodes
 
 ### Introduction
 
