@@ -365,7 +365,8 @@ while [expression]:
 
 To iterate a range, array or table a *for* loop is used. For loops store the index in the loop variable on each iteration.
 
-`<code python>`for i in [0,1,2]:
+```python
+for i in [0,1,2]:
     statement # loop iterates 3 times, i being 0,1 and 2
 
 var dict = {"a":0, "b":1, "c": 2}
@@ -379,7 +380,9 @@ for i in range(1,3):
     statement # similar to [1,2] but does not allocate an array
 
 for i in range(2,8,2):
-    statement # similar to [2,4,6] but does not allocate an array`</code>`
+    statement # similar to [2,4,6] but does not allocate an array
+```
+
 #  Classes 
 
 By default, the body of a script file is an unnamed class, and it can only be referenced externally as a resource or file. Class syntax is meant to be very compact and can only contain member variables or functions. Static functions are allowed, but not static members (in the spirit of thread safety, since scripts can be initialized in separate threads without the user knowing). In the same way, member variables (including arrays and dictionaries) are initialized every time an instance is created.
@@ -388,15 +391,19 @@ By default, the body of a script file is an unnamed class, and it can only be re
 
 Example of a class file, imagine it being stored in a file like myclass.gd.
 
-`<code python>`var a=5
+```python
+var a=5
 
 func print_value_of_a():
-    print(a)`</code>`
+    print(a)
+```
+
 ##  Inheritance 
 
 A class-file can inherit from a global class, another file or a subclass inside another file. Multiple inheritance is not allowed. The ��extends�� syntax is used:
 
-`<code python>`# extend from some class (global)
+```python
+# extend from some class (global)
 extends SomeClass 
 
 # optionally, extend from another file
@@ -405,17 +412,22 @@ extends "somefile.gd"
 
 # extend from a subclass in another file
 
-extends "somefile.gd".Subclass `</code>`
+extends "somefile.gd".Subclass 
+```
+
 ##  Inheritance Testing 
 
 It is possible to check if an instance inherits from a given class. For this the ��extends�� keyword can be used as an operator instead:
 
-`<code python>`const enemy_class = preload("enemy.gd") # cache the enemy class
+```python
+const enemy_class = preload("enemy.gd") # cache the enemy class
 
 [..]
 
 if ( entity extends enemy_class ):
-    entity.apply_damage()`</code>`
+    entity.apply_damage()
+```
+
 ##  Constructor 
 
 A class can have an optional constructor, a function named ��_init�� that is called when the class is instanced.
@@ -424,19 +436,23 @@ A class can have an optional constructor, a function named ��_init�� tha
 
 A class file can have subclasses. Syntax should be straightforward:
 
-`<code python>`class SomeSubClass:
+```python
+class SomeSubClass:
     var a=5
     func print_value_of_a():
         print(a)
 
 func _init():
     var sc = SomeSubClass.new() #instance by calling built-in new
-    sc.print_value_of_a()`</code>`
+    sc.print_value_of_a()
+```
+
 ##  Classes as Objects 
 
 It may be desired at some point to load a class from a file and then instance it. Since the global scope does not exist, classes must be loaded as a resource. Instancing is done by calling the ��new�� function in a class object:
 
-`<code python>`#load the class (loaded every time the script is instanced)
+```python
+#load the class (loaded every time the script is instanced)
 var MyClass = load("myclass.gd")
 
 # alternatively, using the preload() function preloads the class at compile time
@@ -445,18 +461,24 @@ var MyClass2 = preload("myclass.gd")
 
 func _init():
     var a = MyClass.new()
-    a.somefunction()`</code>`
+    a.somefunction()
+```
+
 ##  Exports 
 
 Class members can be exported. This means their value gets saved along with a scene. If class members have initializers to constant expressions, they will be available for editing in the property editor. Exporting is done by using the export keyword:
 
-`<code python>`extends Button
+```python
+extends Button
 
 export var data # value will be saved
-export var number=5 # also available to the property editor`</code>`
+export var number=5 # also available to the property editor
+```
+
 One of the fundamental benefits of exporting member variables is to have them visible in the property editor. This way artists and game designers can modify values that later influence how the program runs. For this, a special export syntax is provided for more detail in the exported variables:
 
-`<code python>`#if the exported value assigns a constant or constant expression, the type will be infered and used in the editor
+```
+#if the exported value assigns a constant or constant expression, the type will be infered and used in the editor
 
 export var number=5
 
@@ -488,35 +510,45 @@ export(float,-10,20,0.2) var k # -10 to 20 allowed, with stepping of 0.2
 # color can hint availability of alpha
 
 export(Color,RGB) var col # Color is RGB
-export(Color,RGBA) var col # Color is RGBA`</code>`
-It must be noted that even if the script is not being run while at the editor, the exported properties are still editable (see below for ��tool��).
+export(Color,RGBA) var col # Color is RGBA
+```
+
+It must be noted that even if the script is not being run while at the editor, the exported properties are still editable (see below for "tool").
 
 ##  Static Functions 
 
-A function can be declared static. When static, it has no access to the instance member variables or ��self��. This is mainly useful to make libraries of helper functions:
+A function can be declared static. When static, it has no access to the instance member variables or "self". This is mainly useful to make libraries of helper functions:
 
-`<code python>`static func sum2(a,b):
-    return a+b`</code>`
+```python
+static func sum2(a,b):
+    return a+b
+```
+
 ##  Tool Mode 
 
-Scripts by default don��t run inside the editor, and only the exported properties can be changed. In some cases it is desired that they do (as long as they don��t execute game code or manually avoid doing so). For this, the ��tool�� keyword exists, and must be placed at the top of the file:
+Scripts by default don't run inside the editor, and only the exported properties can be changed. In some cases it is desired that they do (as long as they don't execute game code or manually avoid doing so). For this, the "tool" keyword exists, and must be placed at the top of the file:
 
-`<code python>`tool
+```python
+tool
 extends Button
 
 func _init():
-    print("Hello")`</code>`
+    print("Hello")
+```
+
 ##  Memory Management 
 
-If a class inherits from *Reference*, then instances will be freed when no longer in use. No garbage collector exists, just simple reference counting. By default, all classes that don��t define inheritance extend *Reference*. If this is not desired, then a class must inherit *Object* manually and must call instance.free(). To avoid reference cycles that can��t be freed, a weakref() function is provided for creating weak references.
+If a class inherits from *Reference*, then instances will be freed when no longer in use. No garbage collector exists, just simple reference counting. By default, all classes that don't define inheritance extend *Reference*. If this is not desired, then a class must inherit *Object* manually and must call instance.free(). To avoid reference cycles that can't be freed, a weakref() function is provided for creating weak references.
 
 ##  Function References 
 
-Functions can��t be referenced because they are not treated as class members. There are two alternatives to this, though. The ��call�� function or the funcref() helper.
+Functions can't be referenced because they are not treated as class members. There are two alternatives to this, though. The "call" function or the funcref() helper.
 
-`<code python>`instance.call("funcname",args) # call a function by bane
+```python
+instance.call("funcname",args) # call a function by bane
 
 var fr = funcref(instance,"funcname") #create a function ref
-fr.exec(args)`</code>`
+fr.exec(args)
+```
 
  --- //[Juan Linietsky](reduzio@gmail.com) 2013/11/10 18:09//
