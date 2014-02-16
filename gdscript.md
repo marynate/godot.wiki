@@ -1,6 +1,6 @@
 #  Introduction 
 
-GDScript is a high level, dynamically typed programming language used to create content. It uses a syntax that is very similar to the Python language (blocks are indent-based) and it¡¯s goal is to be very optimal and tigthly integrated with the engine, allowing great flexibility for content creation and integration.
+GDScript is a high level, dynamically typed programming language used to create content. It uses a syntax that is very similar to the Python language (blocks are indent-based) and it's goal is to be very optimal and tigthly integrated with the engine, allowing great flexibility for content creation and integration.
 
 #  History 
 
@@ -25,82 +25,80 @@ Finally, GDScript was written. The language and interpreter for it ended up bein
 
 #  Example 
 
-Some people can learn better by just taking a look at the syntax, so here¡¯s a simple example of how it looks.
+Some people can learn better by just taking a look at the syntax, so here's a simple example of how it looks.
 
-`<code python>`#a file is a class!
-
+```python
+#a file is a class!
+ 
 # inheritance
-
 extends BaseClass
-
+ 
 # member variables
-
+ 
 var a=5 
 var s="Hello"
 var arr=[1,2,3]
 var dict={"key":"value", 2:3}
-
+ 
 # constants
-
+ 
 const answer=42
 const thename="Charly"
-
+ 
 # built-in vector types
-
+ 
 var v2 = Vector2(1,2)
 var v3 = Vector3(1,2,3)
-
+ 
 # function
-
+ 
 func some_function(param1,param2):
     var local_var=5
-
+ 
     if param1 < local_var:
         print(param1)
     elif param2 > 5:
         print(param2)
     else:
         print("fail!")
-
+ 
     for i in range(20):
         print(i)
-
+ 
     while(param2!=0):
         param2-=1
-
+ 
     var local_var2 = param1+3
     return local_var2
-
-
+ 
+ 
 # subclass
-
+ 
 class Something:
     var a=10
-
+ 
 # constructor
-
+ 
 func _init():
     print("constructed!")
     var lv = Something.new()
     print(lv.a)
-    
+ 
 #pass
-
-    
+ 
 func emptyfunc():
      pass # pass does nothing, allows an empty function
-     
-`</code>`
+```
     
 #  Language 
 
 ##  Identifiers 
 
-Any string that restricts itself to alphabetic characters (¡¯a¡¯ to ¡¯z¡¯ and ¡¯A¡¯ to ¡¯Z¡¯), digits (¡¯0¡¯ to ¡¯9¡¯) and ¡¯_¡¯ qualifies as an identifier. As an extra restriction, identifiers must not begin with a digit. Identifiers are case-sensitive (¡¯foo¡¯ is different to ¡¯FOO¡¯).
+Any string that restricts itself to alphabetic characters ('a' to 'z' and 'A' to 'Z'), digits ('0' to '9') and '_' qualifies as an identifier. As an extra restriction, identifiers must not begin with a digit. Identifiers are case-sensitive ('foo' is different to 'FOO').
 
 ##  Keywords 
 
-The following is the list of keywords supported by the language. Since keywords are reserved words (tokens), they can¡¯t be used as identifiers:
+The following is the list of keywords supported by the language. Since keywords are reserved words (tokens), they can't be used as identifiers:
 
 **and break class const continue elif else enum export extends false for func if in null or pass return self tool true var while**
 
@@ -108,241 +106,261 @@ The following is the list of keywords supported by the language. Since keywords 
 
 The following is the list of supported operators and their precedence (TODO, change since this was made to reflect python operators)
 
- | Operator              | Description                    |                            
- | --------              | -----------                    |                            
- | %%x[index]%%          | Subscription, Highest Priority |                            
- | x.attribute           | Attribute Reference            |                            
- | extends               | Instance Type Checker          |                            
- | %%~%%                 | Bitwise NOT                    |                            
- | -x                    | Negative                       |                            
- | * / %                 | Mult / Div / Remainder         |                            
- | + -                   | Addition / Substraction        |                            
- | %%`<< >`>%%             | Bit Shifting                   |                            
- | &                     | Bitwise AND                    |                            
- | %%^%%                 | Bitwise XOR                    |                            
- | %%                    | %%                             | Bitwise OR                  |           
- | %%`< >` == != >= <=%%   | Comparisons                    |                            
- | in                    | Content Test                   |                            
- | %%! not%%             | Boolean NOT                    |                            
- | and &&                | Boolean AND                    |                            
- | or %%                 |                                | %%                          | Boolean OR | 
- | %%= += -= *= /= %= &= | =%%                            | Assignment, Lowest Priority |           
+| Operator | Description |
+| :------- | :-----------|
+| x[index]          | Subscription, Highest Priority |                            
+| x.attribute           | Attribute Reference            |                            
+| extends               | Instance Type Checker          |                            
+| ~                 | Bitwise NOT                    |                            
+| -x                    | Negative                       |                            
+| * / %                 | Mult / Div / Remainder         |                            
+| + -                   | Addition / Substraction        |                            
+| << >>             | Bit Shifting                   |                            
+| &                     | Bitwise AND                    |                            
+| ^                 | Bitwise XOR                    |                            
+| \|                             | Bitwise OR                  |           
+| < > == != >= <=   | Comparisons                    |                            
+| in                    | Content Test                   |                            
+| ! not             | Boolean NOT                    |                            
+| and &&                | Boolean AND                    |                            
+| or \|\|                          | Boolean OR | 
+| = += -= *= /= %= &= \|=           | Assignment, Lowest Priority |           
 
 ##  Literals 
 
- | Literal           | Name                         | 
- | -------           | ----                         | 
- | 45                | Base 10 Integer              | 
- | 0x8F51            | Base 16 (hex) Integer        | 
- | 3.14, 58.1e-10    | Floating Point Number (real) | 
- | ¡¯Hello¡¯, ¡°Hi¡± | Strings                      | 
- | @"Node/Label"     | Node Path or StringName      | 
+| Literal           | Name                         | 
+| :-------          | :----                         | 
+| 45                | Base 10 Integer              | 
+| 0x8F51            | Base 16 (hex) Integer        | 
+| 3.14, 58.1e-10    | Floating Point Number (real) | 
+| 'Hello', 'Hi' | Strings                      | 
+| @"Node/Label"     | Node Path or StringName      | 
 
 ##  Comments 
 
-Anything from a ¡¯#¡¯ to the end of the line is ignored and is considered a comment.
+Anything from a '#' to the end of the line is ignored and is considered a comment.
 
-	:::python
-	# This is a comment`</code>`
-	#   Built-in Types 
-	
-	##   Basic Bult-In Types 
-	
-	A variable in GDScript can be assigned many of several built-in types.
-	
-	###   null 
-	
-	¡¯null¡¯ is a data type that contains no information, nothing assigned, and it¡¯s just empy. It can only be set to one value: ¡¯null¡¯.
-	
-	###   bool 
-	
-	Boolean data type, can only contain ¡¯true¡¯ or ¡¯false¡¯.
-	
-	###   int 
-	
-	Integer data type, can only contain integer numbers, negative and positive.
-	
-	###   float 
-	
-	contains a floating point value (real).
-	
-	###   String 
-	
-	Sequence of characters in unicode format. Strings can contain the standard C escape sequences.
-	
-	##   Vector Built-In Types 
-	
-	###   Vector2/Size2 
-	
-	2D vector type, containing x and y fields. Can alternatively access fields as width and height for readability. Can also be accessed as array.
-	
-	###   Rect2 
-	
-	2D Rectangle type. Contains 2 vectors fields, ¡°pos¡± and size¡¯¡¯. Alternatively contains an ¡°end¡± field which is ¡°pos+size¡±.
-	
-	###   Vector3 
-	
-	3D vector type. Contains x, y and z fields. Can also be accessed as array.
-	
-	###   Matrix32 
-	
-	3x2 matrix used for 2D transforms.
-	
-	###   Plane 
-	
-	3D Plane type in normalized form. Contains a ¡°normal¡± vector field and a ¡°d¡± scalar distance.
-	
-	###   Quat 
-	
-	Quaternion, datatype used for representing a 3D rotation. It¡¯s useful for interpolating rotations.
-	
-	###   AABB/Box3 
-	
-	Axis Aligned bounding box (or alternatively, 3D box). Contains 2 vectors fields, ¡°pos¡± and size¡¯¡¯. Alternatively contains an ¡°end¡± field which is ¡°pos+size¡±.
-	
-	###   Matrix3 
-	
-	3x3 matrix used for 3D rotation and scale. Contains 3 vector fields x,y and z. Can also be accessed as array of 3D vectors.
-	
-	###   Transform 
-	
-	3D Transform, contains a Matrix3 field ¡°basis¡± and a Vector3 field ¡°origin¡±.
-	
-	##   Engine Built-In Types 
-	
-	###   Color 
-	
-	Color datatype, contains r,g,b,a fields. Can also be accessed as h,s,v for hue/saturation/value.
-	
-	###   Image 
-	
-	Contains a 2D Image of custom format and allows direct access to the pixels.
-	
-	###   NodePath 
-	
-	Compiled path to a node, used mainly in the scene system. Can be easily asigned from/to a String.
-	
-	###   RID 
-	
-	Resource ID (RID). Servers use generic RIDs to reference opaque data.
-	
-	###   Object 
-	
-	Base class for anything not a built-in type.
-	
-	###   InputEvent 
-	
-	Events from input devices are contained in very compact form in InputEvent objects. Due to fact they can be received in high amounts from frame to frame, they are optimized in their own datatype.
-	
-	##   Container Built-In Types 
-	
-	###   Array 
-	
-	Generic sequence of objects. It¡¯s size can be changed to anything and starts from index 0.
-	
-	`<code python>`var arr=[]
-	arr=[1,2,3]
-	arr[0]="Hi!"`</code>`
-	Arrays are allocated linearly in memory, so they are fast, but very large arrays (more than tens of thousands of elements) may cause fragmentation. 
-	
-	There are specialized arrays (listed below) for some built-in datatypes which do not suffer from this and use  less memory, but they are atomic and generally run a little slower, so they are only justified for very large amount of data.
-	
-	###   Dictionary 
-	
-	Associative container which contains values referenced by unique keys.
-	
-	`<code python>`var d={4:5, "a key":"a value", 28:[1,2,3]}
-	d["Hi!"]=0
+```python
+# This is a comment
+```
 
+#   Built-in Types 
+	
+##   Basic Bult-In Types 
+	
+A variable in GDScript can be assigned many of several built-in types.
+	
+###   null 
+	
+'null' is a data type that contains no information, nothing assigned, and it's just empy. It can only be set to one value: 'null'.
+	
+###   bool 
+	
+Boolean data type, can only contain 'true' or 'false'.
+	
+###   int 
+	
+Integer data type, can only contain integer numbers, negative and positive.
+	
+###   float 
+	
+contains a floating point value (real).
+	
+###   String 
+	
+Sequence of characters in unicode format. Strings can contain the standard C escape sequences.
+	
+##   Vector Built-In Types 
+	
+###   Vector2/Size2 
+	
+2D vector type, containing x and y fields. Can alternatively access fields as width and height for readability. Can also be accessed as array.
+	
+###   Rect2 
+	
+2D Rectangle type. Contains 2 vectors fields, "pos" and "size". Alternatively contains an "end" field which is "pos+size".
+	
+###   Vector3 
+	
+3D vector type. Contains x, y and z fields. Can also be accessed as array.
+	
+###   Matrix32 
+	
+3x2 matrix used for 2D transforms.
+	
+###   Plane 
+	
+3D Plane type in normalized form. Contains a "normal" vector field and a "d" scalar distance.
+	
+###   Quat 
+	
+Quaternion, datatype used for representing a 3D rotation. It's useful for interpolating rotations.
+	
+###   AABB/Box3 
+	
+Axis Aligned bounding box (or alternatively, 3D box). Contains 2 vectors fields, "pos" and "size". Alternatively contains an "end" field which is "pos+size".
+	
+###   Matrix3 
+	
+3x3 matrix used for 3D rotation and scale. Contains 3 vector fields x,y and z. Can also be accessed as array of 3D vectors.
+	
+###   Transform 
+	
+3D Transform, contains a Matrix3 field "basis" and a Vector3 field "origin".
+	
+##   Engine Built-In Types 
+	
+###   Color 
+	
+Color datatype, contains r,g,b,a fields. Can also be accessed as h,s,v for hue/saturation/value.
+	
+###   Image 
+	
+Contains a 2D Image of custom format and allows direct access to the pixels.
+	
+###   NodePath 
+	
+Compiled path to a node, used mainly in the scene system. Can be easily asigned from/to a String.
+	
+###   RID 
+	
+Resource ID (RID). Servers use generic RIDs to reference opaque data.
+	
+###   Object 
+	
+Base class for anything not a built-in type.
+	
+###   InputEvent 
+	
+Events from input devices are contained in very compact form in InputEvent objects. Due to fact they can be received in high amounts from frame to frame, they are optimized in their own datatype.
+	
+##   Container Built-In Types 
+	
+###   Array 
+	
+Generic sequence of objects. It's size can be changed to anything and starts from index 0.
+	
+```python
+var arr=[]
+arr=[1,2,3]
+arr[0]="Hi!"
+```
+
+Arrays are allocated linearly in memory, so they are fast, but very large arrays (more than tens of thousands of elements) may cause fragmentation. 
+	
+There are specialized arrays (listed below) for some built-in datatypes which do not suffer from this and use  less memory, but they are atomic and generally run a little slower, so they are only justified for very large amount of data.
+	
+###   Dictionary 
+	
+Associative container which contains values referenced by unique keys.
+	
+```python
+var d={4:5, "a key":"a value", 28:[1,2,3]}
+d["Hi!"]=0
+```
 
 Lua-style table syntax is also supported, given it's easier to write and read:
 
-	:::python
-	
-	var d= {
-	  somekey=2,
-	  otherkey=[2,3,4],
-	  morekey="Hello"
-	}
-
+```python
+var d= {
+  somekey=2,
+  otherkey=[2,3,4],
+  morekey="Hello"
+}
+```
 
 ###  ByteArray 
 
-Array of bytes. Can only contains bytes (integers from 0 to 255). Optimized for memory usage, can¡¯t fragment the memory.
+Array of bytes. Can only contains bytes (integers from 0 to 255). Optimized for memory usage, can't fragment the memory.
 
 ###  IntArray 
 
-Array of integers. Can only contain integers. Optimized for memory usage, can¡¯t fragment the memory.
+Array of integers. Can only contain integers. Optimized for memory usage, can't fragment the memory.
 
 ###  FloatArray 
 
-Array of floats, can only contain floats. Optimized for memory usage, can¡¯t fragment the memory.
+Array of floats, can only contain floats. Optimized for memory usage, can't fragment the memory.
 
 ###  StringArray 
 
-Array of strings, can only contain strings. Optimized for memory usage, can¡¯t fragment the memory.
+Array of strings, can only contain strings. Optimized for memory usage, can't fragment the memory.
 
 ###  Vector2Array 
 
-Array of Vector2, can only contain 2D Vectors. Optimized for memory usage, can¡¯t fragment the memory.
+Array of Vector2, can only contain 2D Vectors. Optimized for memory usage, can't fragment the memory.
 
 ###  Vector3Array 
 
-Array of Vector3, can only contain 3D Vectors. Optimized for memory usage, can¡¯t fragment the memory.
+Array of Vector3, can only contain 3D Vectors. Optimized for memory usage, can't fragment the memory.
 
 ###  ColorArray 
 
-Array of Color, can only contains colors. Optimized for memory usage, can¡¯t fragment the memory.
+Array of Color, can only contains colors. Optimized for memory usage, can't fragment the memory.
 
 #  Data 
 
 ##  Variables 
 
-Variables can exist as class members or local to functions. They are created with the ¡°var¡± keyword and may be, optionally, be assigned a value upon initialization.
+Variables can exist as class members or local to functions. They are created with the 'var' keyword and may be, optionally, be assigned a value upon initialization.
 
-`<code python>`var a # datatype is null by default
+```python
+var a # datatype is null by default
 var b = 5
 var c = 3.8
-var d = b+c # variables are always initialized in order`</code>`
+var d = b+c # variables are always initialized in order
+```
+
 ##  Constants 
 
 Constants are similar to variables, but must be constants or constant expressions and must be assigned on initialization.
 
-`<code python>`const a = 5
+```python
+const a = 5
 const b = Vector2(20,20)
 const c = 10+20 # constant expression
 const d = Vector2(20,30).x # constant expression: 20
 const e = [1,2,3,4][0] # constant expression: 1
 const f = sin(20) # sin() can be used in constant expression
-const g = x+20 # invalid, not a constant expression!`</code>`
+const g = x+20 # invalid, not a constant expression!
+```
+
 ##  Functions 
 
-Functions always belong to a class. The scope priority for variable look-up is: local -> class member -> global. ¡°self¡± is provided as an option for accessing class members but is not required always (and must *not* be defined as first parameter, like in Python). For performance reasons, functions are not considered class members, so they can¡¯t be referenced directly. A function can return at any point. The default return value is null.
+Functions always belong to a class. The scope priority for variable look-up is: local -> class member -> global. "self" is provided as an option for accessing class members but is not required always (and must *not* be defined as first parameter, like in Python). For performance reasons, functions are not considered class members, so they can't be referenced directly. A function can return at any point. The default return value is null.
 
-`<code python>`func myfunction(a,b):
+```python
+func myfunction(a,b):
     print(a)
     print(b)
-    return a+b # return is optional, otherwise null is returned`</code>`
+    return a+b # return is optional, otherwise null is returned
+```
+
 ###  Statements and Control Flow 
 
-Statements are standard, and can be assignments, function calls, control flow structures, etc (see below). ¡°;¡± as separator is entirely optional.
+Statements are standard, and can be assignments, function calls, control flow structures, etc (see below). ";" as separator is entirely optional.
 
 ###  if/else/elif 
 
 Simple conditions are created by using the *if/else/elif* syntax. Parenthesis around statements is allowed but not requiered. Given the nature of the tab-based indentation, elif can be used instead of else:/if: to mantain a level of indentation.
 
-`<code python>`if [expression]:
+```python
+if [expression]:
     statement(s)
 elif [expression]:
     statement(s)
 else:
-    statement(s)`</code>`
+    statement(s)
+```
+
 ###  while 
 
 Simple loops are created by using *while* syntax. Loops can be broken using *break*, or continued using *continue*:
 
-`<code python>`while [expression]:
-    statement(s)`</code>`
+```python
+while [expression]:
+    statement(s)
+```
+
 ###  for 
 
 To iterate a range, array or table a *for* loop is used. For loops store the index in the loop variable on each iteration.
@@ -376,7 +394,7 @@ func print_value_of_a():
     print(a)`</code>`
 ##  Inheritance 
 
-A class-file can inherit from a global class, another file or a subclass inside another file. Multiple inheritance is not allowed. The ¡°extends¡± syntax is used:
+A class-file can inherit from a global class, another file or a subclass inside another file. Multiple inheritance is not allowed. The ï¿½ï¿½extendsï¿½ï¿½ syntax is used:
 
 `<code python>`# extend from some class (global)
 extends SomeClass 
@@ -390,7 +408,7 @@ extends "somefile.gd"
 extends "somefile.gd".Subclass `</code>`
 ##  Inheritance Testing 
 
-It is possible to check if an instance inherits from a given class. For this the ¡°extends¡± keyword can be used as an operator instead:
+It is possible to check if an instance inherits from a given class. For this the ï¿½ï¿½extendsï¿½ï¿½ keyword can be used as an operator instead:
 
 `<code python>`const enemy_class = preload("enemy.gd") # cache the enemy class
 
@@ -400,7 +418,7 @@ if ( entity extends enemy_class ):
     entity.apply_damage()`</code>`
 ##  Constructor 
 
-A class can have an optional constructor, a function named ¡°_init¡± that is called when the class is instanced.
+A class can have an optional constructor, a function named ï¿½ï¿½_initï¿½ï¿½ that is called when the class is instanced.
 
 ##  Sub Classes 
 
@@ -416,7 +434,7 @@ func _init():
     sc.print_value_of_a()`</code>`
 ##  Classes as Objects 
 
-It may be desired at some point to load a class from a file and then instance it. Since the global scope does not exist, classes must be loaded as a resource. Instancing is done by calling the ¡°new¡± function in a class object:
+It may be desired at some point to load a class from a file and then instance it. Since the global scope does not exist, classes must be loaded as a resource. Instancing is done by calling the ï¿½ï¿½newï¿½ï¿½ function in a class object:
 
 `<code python>`#load the class (loaded every time the script is instanced)
 var MyClass = load("myclass.gd")
@@ -471,17 +489,17 @@ export(float,-10,20,0.2) var k # -10 to 20 allowed, with stepping of 0.2
 
 export(Color,RGB) var col # Color is RGB
 export(Color,RGBA) var col # Color is RGBA`</code>`
-It must be noted that even if the script is not being run while at the editor, the exported properties are still editable (see below for ¡°tool¡±).
+It must be noted that even if the script is not being run while at the editor, the exported properties are still editable (see below for ï¿½ï¿½toolï¿½ï¿½).
 
 ##  Static Functions 
 
-A function can be declared static. When static, it has no access to the instance member variables or ¡°self¡±. This is mainly useful to make libraries of helper functions:
+A function can be declared static. When static, it has no access to the instance member variables or ï¿½ï¿½selfï¿½ï¿½. This is mainly useful to make libraries of helper functions:
 
 `<code python>`static func sum2(a,b):
     return a+b`</code>`
 ##  Tool Mode 
 
-Scripts by default don¡¯t run inside the editor, and only the exported properties can be changed. In some cases it is desired that they do (as long as they don¡¯t execute game code or manually avoid doing so). For this, the ¡°tool¡± keyword exists, and must be placed at the top of the file:
+Scripts by default donï¿½ï¿½t run inside the editor, and only the exported properties can be changed. In some cases it is desired that they do (as long as they donï¿½ï¿½t execute game code or manually avoid doing so). For this, the ï¿½ï¿½toolï¿½ï¿½ keyword exists, and must be placed at the top of the file:
 
 `<code python>`tool
 extends Button
@@ -490,11 +508,11 @@ func _init():
     print("Hello")`</code>`
 ##  Memory Management 
 
-If a class inherits from *Reference*, then instances will be freed when no longer in use. No garbage collector exists, just simple reference counting. By default, all classes that don¡¯t define inheritance extend *Reference*. If this is not desired, then a class must inherit *Object* manually and must call instance.free(). To avoid reference cycles that can¡¯t be freed, a weakref() function is provided for creating weak references.
+If a class inherits from *Reference*, then instances will be freed when no longer in use. No garbage collector exists, just simple reference counting. By default, all classes that donï¿½ï¿½t define inheritance extend *Reference*. If this is not desired, then a class must inherit *Object* manually and must call instance.free(). To avoid reference cycles that canï¿½ï¿½t be freed, a weakref() function is provided for creating weak references.
 
 ##  Function References 
 
-Functions can¡¯t be referenced because they are not treated as class members. There are two alternatives to this, though. The ¡°call¡± function or the funcref() helper.
+Functions canï¿½ï¿½t be referenced because they are not treated as class members. There are two alternatives to this, though. The ï¿½ï¿½callï¿½ï¿½ function or the funcref() helper.
 
 `<code python>`instance.call("funcname",args) # call a function by bane
 
