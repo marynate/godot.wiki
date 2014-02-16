@@ -53,7 +53,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  8.  [Resources](tutorial_resources)
  9.  [File System](tutorial_fs)
  10.  [SceneMainLoop](tutorial_scene_main_loop)
- 11.  [Singletons (Autoload)](tutorial_singletons)
+ 11.  [Singletons (Autoload)](Singletons-(AutoLoad))
 
 #### Intermediate
 
