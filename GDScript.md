@@ -400,7 +400,7 @@ func print_value_of_a():
 
 ##  Inheritance 
 
-A class-file can inherit from a global class, another file or a subclass inside another file. Multiple inheritance is not allowed. The ��extends�� syntax is used:
+A class-file can inherit from a global class, another file or a subclass inside another file. Multiple inheritance is not allowed. The "extends" syntax is used:
 
 ```python
 # extend from some class (global)
@@ -417,7 +417,7 @@ extends "somefile.gd".Subclass
 
 ##  Inheritance Testing 
 
-It is possible to check if an instance inherits from a given class. For this the ��extends�� keyword can be used as an operator instead:
+It is possible to check if an instance inherits from a given class. For this the "extends" keyword can be used as an operator instead:
 
 ```python
 const enemy_class = preload("enemy.gd") # cache the enemy class
@@ -430,7 +430,7 @@ if ( entity extends enemy_class ):
 
 ##  Constructor 
 
-A class can have an optional constructor, a function named ��_init�� that is called when the class is instanced.
+A class can have an optional constructor, a function named "_init" that is called when the class is instanced.
 
 ##  Sub Classes 
 
@@ -449,7 +449,7 @@ func _init():
 
 ##  Classes as Objects 
 
-It may be desired at some point to load a class from a file and then instance it. Since the global scope does not exist, classes must be loaded as a resource. Instancing is done by calling the ��new�� function in a class object:
+It may be desired at some point to load a class from a file and then instance it. Since the global scope does not exist, classes must be loaded as a resource. Instancing is done by calling the "new" function in a class object:
 
 ```python
 #load the class (loaded every time the script is instanced)
