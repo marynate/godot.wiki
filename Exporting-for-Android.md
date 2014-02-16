@@ -1,4 +1,3 @@
-## Exporting for Android
 
 Exporting for android has much less requirements than compiling Godot for it. As follows are the steps to setup the SDK and the engine.
 
