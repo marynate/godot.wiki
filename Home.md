@@ -2,11 +2,11 @@ Welcome to the Godot Engine wiki!
 
 At the moment documentation for Godot is been migrated from http://www.godotengine.org/wiki/
 
-# Introduction
+## Introduction
 
 Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
 
-# Downloads
+## Downloads
 
 
 `<embed :latest_build/>` 
@@ -34,7 +34,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
 
 * [Export Templates](http://www.godotengine.org/builds/templates/export_templates.zip) (needed to export to all platforms)
 
-# Tutorials
+## Tutorials
 
 ####  Basic (Step by Step)
 
@@ -76,7 +76,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [Editor Scene Loader](editor_scene_loader) - Writing a scene format loader.
  * [Editor 3D Import](editor_import_3d) - Writing a script for customizing imported 3D scenes.
 
-# Reference
+## Reference
 
 #### Class List
 
@@ -92,7 +92,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [Shader](shader) - Built-in, portable, shader language.
  * [Locales](locales) - List of supported locale strings.
 
-# Asset Pipeline
+## Asset Pipeline
 
 #### Import
 
@@ -115,6 +115,6 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [HTML5](export_html5) - Exporting for HTML5 (using asm.js).
  * [Consoles](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
-# Advanced
+## Advanced
 
 [Advanced Topics](advanced) - (C++ Programming, File Formats, Porting, etc).
