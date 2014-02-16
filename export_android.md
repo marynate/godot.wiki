@@ -16,9 +16,9 @@ Android needs a debug keystore file to install to devices and distribute non-rel
 
 If you can't find it or need to generate one, the keytool command from the JDK can be used for this purpose:
 
-	
-	keytool -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999
-
+```
+kkeytool ​-keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "​CN=Android Debug,​O=Android,​C=US"​ -validity 9999
+```
 
 #### Make sure you have adb
 
@@ -44,4 +44,3 @@ In that screen, the path to 3 files needs to be set:
 *  The debug keystore
 
 Once that is configured, everything is ready to export to Android!
-
