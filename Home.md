@@ -4,7 +4,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ## Quick Jumps
 
-| [_FAQ_](faq)| [Download](#download) | [Tutorials](#tutorials) | [Scripts](scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
+| [FAQ](faq)| [Download](#download) | [Tutorials](#tutorials) | [Scripts](scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ***
