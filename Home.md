@@ -122,7 +122,6 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  * [_HTML5_](export_html5) - Exporting for HTML5 (using asm.js).
  * [_Consoles_](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
-####  Basic (Step by Step)
 <a name="advanced" />
 ## Advanced
 
