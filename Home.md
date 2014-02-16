@@ -4,7 +4,7 @@ _At the moment documentation for Godot is been migrated from http://www.godoteng
 
 ## Quick Jumps
 
-| FAQ         | [Download](#download) | [Tutorials](#tutorials) | Scripts | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
+| FAQ         | [Download](#download) | [Tutorials](#tutorials) | [Scripts](#scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ***
@@ -81,6 +81,11 @@ _At the moment documentation for Godot is been migrated from http://www.godoteng
  * [Editor Scene Loader](editor_scene_loader) - Writing a scene format loader.
  * [Editor 3D Import](editor_import_3d) - Writing a script for customizing imported 3D scenes.
 
+<a name="scripts" />
+## Scripts
+
+Collection of scripts used in Godot engine. All scripts/codes posted here should follow [script template](script_template_v1), and all scripts/codes are assumed released under same MIT license of Godot Engine.
+
 <a name="reference" />
 ## Reference
 
@@ -122,6 +127,7 @@ _At the moment documentation for Godot is been migrated from http://www.godoteng
  * [HTML5](export_html5) - Exporting for HTML5 (using asm.js).
  * [Consoles](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
+####  Basic (Step by Step)
 <a name="advanced" />
 ## Advanced
 
