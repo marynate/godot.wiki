@@ -14,7 +14,7 @@ Godot also uses the [extend](http://c2.com/cgi/wiki?EmbedVsExtend) pattern for s
 
 ### GDScript
 
-[GDScript](gdscript) (click link for reference) is a dynamically typed scripting language to fit inside Godot. It was designed with the following goals:
+[GDScript](GDScript) (click link for reference) is a dynamically typed scripting language to fit inside Godot. It was designed with the following goals:
 
 
 *  First and most importantly, making it simple, familiar and as easy to learn as possible.
@@ -93,32 +93,27 @@ For this, there is a function that is probably the one that Godot programmers wi
 
 To fetch the button, the following must be used:
 
-	:::python
-	
-	get_node("Button")
-	
-
+```python
+get_node("Button")
+```
 
 So, next, a callback will be added for when a button is pressed, that will change the label's text:
 
-	:::python
-	
-	func _on_button_pressed():	
-		get_node("Label").set_text("HELLO!")
-	
-
-
+```python
+func _on_button_pressed():	
+	get_node("Label").set_text("HELLO!")
+```
 Finally, the button "pressed" signal will be connected to that callback in _ready(), by using [connect](class_list/object#connect)().
 
-	:::python
+```python
 	
-	func _ready():
-		get_node("Button").connect("pressed",self,"_on_button_pressed")
-
+func _ready():
+	get_node("Button").connect("pressed",self,"_on_button_pressed")
+```
 
 The final script should look like this:
 
-	:::python
+```python
 	
 	
 	extends Panel
@@ -132,8 +127,7 @@ The final script should look like this:
 	
 	func _ready():
 		get_node("Button").connect("pressed",self,"_on_button_pressed")
-	
-	
+```
 
 
 Running the scene should have the expected result when pressing the button:
