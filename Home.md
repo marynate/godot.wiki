@@ -43,7 +43,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ####  Basic (Step by Step)
 
- 1.  [ Scenes and Nodes](Scenes and Nodes)
+ 1.  [ Scenes and Nodes](Tutorial Scenes and Nodes)
  2.  [Scripting](Scripting)
  3.  [Scripting (Continued)](tutorial_scripting_2)
  4.  [Creating a 2D Game](tutorial_2d)
