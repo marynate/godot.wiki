@@ -1,4 +1,3 @@
-# Command Line Tutorial
 
 Some developers like using the command line extensively. Godot is designed to be friendly to them, so here are the steps for working entirely from the command line. Given the engine relies on little to no external libraries, initialization times are pretty fast, making it suitable for this workflow.
 
@@ -36,7 +35,7 @@ If a scene has been created and saved, it can be edited later by running the sam
 
 ### Erasing a Scene
 
-Godot is friends with your filesystem, and will not create extra metadata files, simply use ¡ärm' to erase a file. Make sure nothing references that scene, or else an error will be thrown upon opening.
+Godot is friends with your filesystem, and will not create extra metadata files, simply use ï¿½ï¿½rm' to erase a file. Make sure nothing references that scene, or else an error will be thrown upon opening.
 
 	
 	user@host:~/newgame$ rm scene.xml
