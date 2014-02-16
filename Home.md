@@ -1,11 +1,15 @@
-Welcome to the Godot Engine wiki!
-
-At the moment documentation for Godot is been migrated from http://www.godotengine.org/wiki/
-
-## Introduction
-
 Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
 
+_At the moment documentation for Godot is been migrated from http://www.godotengine.org/wiki/_
+
+## Quick Jumps
+
+| FAQ         | [Download](#download) | [Tutorials](#tutorials) | Scripts | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+
+***
+
+<a name="download" />
 ## Downloads
 
 
@@ -34,6 +38,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
 
 * [Export Templates](http://www.godotengine.org/builds/templates/export_templates.zip) (needed to export to all platforms)
 
+<a name="tutorials" />
 ## Tutorials
 
 ####  Basic (Step by Step)
@@ -76,6 +81,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [Editor Scene Loader](editor_scene_loader) - Writing a scene format loader.
  * [Editor 3D Import](editor_import_3d) - Writing a script for customizing imported 3D scenes.
 
+<a name="reference" />
 ## Reference
 
 #### Class List
@@ -92,6 +98,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [Shader](shader) - Built-in, portable, shader language.
  * [Locales](locales) - List of supported locale strings.
 
+<a name="asset_pipeline" />
 ## Asset Pipeline
 
 #### Import
@@ -115,6 +122,7 @@ Welcome to the Godot Engine documentation center. The aim of these pages is to p
  * [HTML5](export_html5) - Exporting for HTML5 (using asm.js).
  * [Consoles](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
+<a name="advanced" />
 ## Advanced
 
 [Advanced Topics](advanced) - (C++ Programming, File Formats, Porting, etc).
