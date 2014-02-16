@@ -4,7 +4,7 @@ _At the moment documentation for Godot is been migrated from http://www.godoteng
 
 ## Quick Jumps
 
-| FAQ         | [Download](#download) | [Tutorials](#tutorials) | [Scripts](#scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
+| [_FAQ_](#faq)| [Download](#download) | [Tutorials](#tutorials) | [Scripts](#scripts) | [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ***
@@ -58,43 +58,43 @@ _At the moment documentation for Godot is been migrated from http://www.godoteng
 #### Intermediate
 
  * [GUI Control Repositioning](tutorial_gui_repositioning)
- * [GUI Skinning](tutorial_gui_skinning)
- * [ Physics Engine (2D)](tutorial_physics_2d)
- * [Cut-Out Animation](tutorial_cutout)
- * [ Creating a 3D game](tutorial_3d) 
- * [Using the AnimationTreePlayer](tutorial_animation_tree)
- * [Supporting Multiple Languages](tutorial_localization)
- * [Creating Resizable GUIs Efficiently](tutorial_resizable_gui)
+ * [_GUI Skinning_](tutorial_gui_skinning)
+ * [ _Physics Engine (2D)_](tutorial_physics_2d)
+ * [_Cut-Out Animation_](tutorial_cutout)
+ * [ _Creating a 3D game_](tutorial_3d) 
+ * [_Using the AnimationTreePlayer_](tutorial_animation_tree)
+ * [_Supporting Multiple Languages_](tutorial_localization)
+ * [_Creating Resizable GUIs Efficiently_](tutorial_resizable_gui)
 
 #### Advanced
 
- * [ Servers (Low Levl API)](tutorial_servers)
- * [Paths](paths)
- * [Thread Safety](thread_safety) - Using Multiple Threads.
- * [Memory](memory) - Memory model and administration.
+ * [_Servers (Low Levl API)_](tutorial_servers)
+ * [_Paths_](paths)
+ * [_Thread Safety_](thread_safety) - Using Multiple Threads.
+ * [_Memory_](memory) - Memory model and administration.
 
 #### Editor Plug-Ins
 
- * [Editor Plugin](editor_plugin) - Writing an editor extension.
- * [Editor Plugin](editor_res_node) - Writing a Resource or Node editor extension.
- * [Editor Import-Export](editor_import) - Writing an editor import-export extension.
- * [Editor Scene Loader](editor_scene_loader) - Writing a scene format loader.
- * [Editor 3D Import](editor_import_3d) - Writing a script for customizing imported 3D scenes.
+ * [_Editor Plugin_](editor_plugin) - Writing an editor extension.
+ * [_Editor Plugin_](editor_res_node) - Writing a Resource or Node editor extension.
+ * [_Editor Import-Export_](editor_import) - Writing an editor import-export extension.
+ * [_Editor Scene Loader_](editor_scene_loader) - Writing a scene format loader.
+ * [_Editor 3D Import_](editor_import_3d) - Writing a script for customizing imported 3D scenes.
 
 <a name="scripts" />
 ## Scripts
 
-Collection of scripts used in Godot engine. All scripts/codes posted here should follow [script template](script_template_v1), and all scripts/codes are assumed released under same MIT license of Godot Engine.
+Collection of scripts used in Godot engine. All scripts/codes posted here should follow [_script template_](script_template_v1), and all scripts/codes are assumed released under same MIT license of Godot Engine.
 
 <a name="reference" />
 ## Reference
 
 #### Class List
 
- * [Alphabetical Class List](class_list/class_list) - List of classes in alphabetical order.
- * [Categorized Class List](class_list/category) - List of classes organized by category.
- * [Inheritance Class Tree](class_list/inheritance) - List of classes organized by inheritance.
- * [Relevant Classes](relevant_classes) - List of the most relevant classes to learn first.
+ * [_Alphabetical Class List_](class_list/class_list) - List of classes in alphabetical order.
+ * [_Categorized Class List_](class_list/category) - List of classes organized by category.
+ * [_Inheritance Class Tree_](class_list/inheritance) - List of classes organized by inheritance.
+ * [_Relevant Classes_](relevant_classes) - List of the most relevant classes to learn first.
 
 #### Languages
 
@@ -110,7 +110,7 @@ Collection of scripts used in Godot engine. All scripts/codes posted here should
 
  * [Import Process](import_process) - The import process described.
  * [Importing Textures](import_textures) - Importing textures.
- * [Importing 3D](import_3d) - Importing 3D scenes.
+ * [_Importing 3D_](import_3d) - Importing 3D scenes.
  * [Importing Fonts](import_fonts) - Importing fonts.
  * [Importing Audio Samples](import_samples) - Importing audio samples.
  * [Importing Translations](import_translation) - Importing translations.
@@ -121,11 +121,11 @@ Collection of scripts used in Godot engine. All scripts/codes posted here should
  * [One Click Deploy](one_click_deploy) - One Click Deploy.
  * [PC](export_pc) - Exporting for PC (Mac, Windows, Linux).
  * [Android](export_android) - Exporting for Android.
- * [BlackBerry 10](export_bb10) - Exporting for BlackBerry 10.
+ * [_BlackBerry 10_](export_bb10) - Exporting for BlackBerry 10.
  * [iOS](export_ios) - Exporting for iOS.
- * [NaCL](export_nacl) - Exporting for Google Native Client.
- * [HTML5](export_html5) - Exporting for HTML5 (using asm.js).
- * [Consoles](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
+ * [_NaCL_](export_nacl) - Exporting for Google Native Client.
+ * [_HTML5_](export_html5) - Exporting for HTML5 (using asm.js).
+ * [_Consoles_](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
 ####  Basic (Step by Step)
 <a name="advanced" />
