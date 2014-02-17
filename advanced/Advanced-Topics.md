@@ -1,7 +1,4 @@
-# Advanced Topics
-
-## Compiling & Running
-
+### Compiling & Running
 
 *  [Windows](compiling_windows) Compiling under Windows.
 
@@ -19,7 +16,7 @@
 
 *  [Compiler Flags](compiling_flags) General Compiler Flags.
 
-## File Formats
+### File Formats
 
 
 *  [XML File](xml_file) XML file format for resources.
@@ -30,7 +27,7 @@
 
 *  [Config File](engine_cfg) Global engine and project settings file (engine.cfg).
 
-## Extending the Engine in C++
+### Extending the Engine in C++
 
 
 *  [Custom Modules](custom_modules) Creating custom modules in C++.
@@ -43,7 +40,7 @@
 
 *  [Platform](add_platform) Porting the engine to a new platform.
 
-## Misc
+### Misc
 
 
 *  [Command Line](command_line) Using the command line, for fans of doing everything in Unix/Windows shell.      
