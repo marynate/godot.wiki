@@ -28,4 +28,4 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ***
 
-_Icons on this page: Freecns Cumulus by [Yannick Lung](www.yanlu.de) in this page._
+_Icons on this page: [Freecns](http://freecns.yanlu.de/) by [Yannick Lung](www.yanlu.de)._
