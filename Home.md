@@ -26,3 +26,5 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  * [Shader](shader) - Built-in, portable, shader language.
  * [Locales](locales) - List of supported locale strings.
 
+##### Wiki Icons
+_We used Freecns Cumulus Icons set by [Yannick Lung](www.yanlu.de) in this page._
