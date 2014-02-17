@@ -1,4 +1,4 @@
-* **What's the "Godot" name came from?**  
+* **Where's the "Godot" name came from?**  
 Quote from [Godot History in Images!](http://www.godotengine.org/wp/?p=91)
 > Godot was not always called Godot, it went through many (horrible) names, in the following order:
 >
