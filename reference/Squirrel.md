@@ -222,4 +222,3 @@ Translate text (use string lookup in Godot translation system).
 
 Print a string to stderr.
 
-
