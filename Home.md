@@ -4,8 +4,10 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ## Quick Jumps
 
+| [[/icons/download.png]] | [[/icons/tutorial.png]] | [[/icons/reference.png]] | [[/icons/repeat.png]] | [[/icons/nuclear.png]] | [[/icons/columns.png]] | [[/icons/star.png]] | [[/icons/list.png]] |
+|:---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
 | [[Downloads]] | [[Tutorials]] |  [API Reference](#reference) | [[Pipeline]] | [[Advanced Topics]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
+
 
 ***
 
