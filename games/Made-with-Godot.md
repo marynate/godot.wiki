@@ -9,10 +9,9 @@ _List official provided demos_
 <a name="community" />
 ### Community Games and Demos
 
-* [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) [_Download_](http://calumk.com/custom/PoppyBalloon/Flappy.zip)
+* [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) by calumk [_Download_](http://calumk.com/custom/PoppyBalloon/Flappy.zip)
 
-* [Robo Jump](http://www.godotengine.org/forum/viewtopic.php?f=8&t=105) [_Download_](https://dl.dropboxusercontent.com/u/80689824/RoboJump_2014_02_16.zip)
+* [Robo Jump](http://www.godotengine.org/forum/viewtopic.php?f=8&t=105) by ret [_Download_](https://dl.dropboxusercontent.com/u/80689824/RoboJump_2014_02_16.zip)
 
 _List free/open source games and demos made with Godot Engine_
-
 
