@@ -1,6 +1,6 @@
 #  Introduction 
 
-Squirrel is a nice scripting language. It¡¯s sort of a mix between Lua, Java and JavaScript and ends up being easy to learn for most programmers. It has more language features than GDScript but it¡¯s also slower, more limited and not as well integrated. This guide will explain how Squirrel is integrated to Godot and all the quirks that are needed to know in order to use it properly.
+Squirrel is a nice scripting language. Itï¿½ï¿½s sort of a mix between Lua, Java and JavaScript and ends up being easy to learn for most programmers. It has more language features than GDScript but itï¿½ï¿½s also slower, more limited and not as well integrated. This guide will explain how Squirrel is integrated to Godot and all the quirks that are needed to know in order to use it properly.
 
 #  Enabling Squirrel 
 
@@ -41,11 +41,11 @@ There are some small differences between the Built-In types in Godot and the one
 
 An attempt will be made to document everything here,but if in doubt about bindings on built-in types, you can always take a loot at the bindings source file in script/squirrel/sq_bind_types.cpp.
 
-Built-In Types in Squirrel are passed by reference (unlike by value like in GD). They also don¡¯t need to be freed.
+Built-In Types in Squirrel are passed by reference (unlike by value like in GD). They also donï¿½ï¿½t need to be freed.
 
 ##  AABB 
 
-¡°pos¡±, ¡°size¡± and ¡°end¡± are not available Use get_pos()/set_pos and get_size()/set_size().
+ï¿½ï¿½posï¿½ï¿½, ï¿½ï¿½sizeï¿½ï¿½ and ï¿½ï¿½endï¿½ï¿½ are not available Use get_pos()/set_pos and get_size()/set_size().
 
 ##  InputEvent 
 
@@ -115,17 +115,17 @@ Additional in-place versions of some functions are available: transpose(), inver
 
 ##  Transform 
 
-¡°basis¡± and ¡°origin¡± members are not available. Use get_basis()/set_basis() and get_origin()/set_origin() instead. Additional in-place versions of some functions are available: invert(), affine_invert(), orthonormalize(), rotate(), translate(), scale().
+ï¿½ï¿½basisï¿½ï¿½ and ï¿½ï¿½originï¿½ï¿½ members are not available. Use get_basis()/set_basis() and get_origin()/set_origin() instead. Additional in-place versions of some functions are available: invert(), affine_invert(), orthonormalize(), rotate(), translate(), scale().
 
 Vector2
 
 ##  Plane 
 
-¡°normal¡± member vector is not available. Use get_normal(), set_normal() instead.
+ï¿½ï¿½normalï¿½ï¿½ member vector is not available. Use get_normal(), set_normal() instead.
 
 ##  Rect2 
 
-¡°pos¡±, ¡°size¡± and ¡°end¡± are not available Use get_pos()/set_pos and get_size()/set_size().
+ï¿½ï¿½posï¿½ï¿½, ï¿½ï¿½sizeï¿½ï¿½ and ï¿½ï¿½endï¿½ï¿½ are not available Use get_pos()/set_pos and get_size()/set_size().
 
 ##  Native Arrays 
 
@@ -170,7 +170,7 @@ Thread support in Squirrel is very poor. This is because of the stack-based natu
 
 #  References 
 
-Godot has a built-in reference counted type used in conjunction with a template (objects that inherit the ¡°Reference¡± class). Since Squirrel also uses reference counting, it becomes impossible for such types in godot to contain a script, because it would result in an un-breakable reference cycle. To avoid this, a Ref() class was created in Squirrel.
+Godot has a built-in reference counted type used in conjunction with a template (objects that inherit the ï¿½ï¿½Referenceï¿½ï¿½ class). Since Squirrel also uses reference counting, it becomes impossible for such types in godot to contain a script, because it would result in an un-breakable reference cycle. To avoid this, a Ref() class was created in Squirrel.
 
 When calling Godot API functions, returned references are wrapped inside Ref() transparently, but the problem arises when creating a Reference-derived object from the code. In such cases, the reference must be wrapped manually like this:
 
@@ -196,11 +196,11 @@ Print stuff to stdout.
 
 ##  dofile(path) 
 
-Execute a squirrel script file and return whatever the file returns. Not recommended to use in production because it can¡¯t be optimized.
+Execute a squirrel script file and return whatever the file returns. Not recommended to use in production because it canï¿½ï¿½t be optimized.
 
 ##  nativeref(var) 
 
-Convert any squirrel type to an engine type. When this type returns to squirrel, it¡¯s converted back. This is useful to add to Godot callbacks to ensure that the datatype is not converted.
+Convert any squirrel type to an engine type. When this type returns to squirrel, itï¿½ï¿½s converted back. This is useful to add to Godot callbacks to ensure that the datatype is not converted.
 
 ##  unicode_split(string) 
 
