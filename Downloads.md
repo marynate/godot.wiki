@@ -1,4 +1,4 @@
-## Official Builds
+### Official Builds
 
 Latest builds:
 
@@ -26,5 +26,5 @@ Latest builds:
 * [Export Templates](http://www.godotengine.org/builds/templates/export_templates.zip) (needed to export to all platforms)
 
 
-## Community Resources
+### Community Resources
 
