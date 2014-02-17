@@ -6,7 +6,7 @@
  1.  [[ Scenes and Nodes ]]
  2.  [Scripting](Scripting)
  3.  [[Scripting (Continued)]]
- 4.  [Creating a 2D Game](tutorial_2d)
+ 4.  [[Creating a 2D Game]]
  5.  [GUI Introduction](tutorial_gui)
  6.  [Creating a Splash Screen](tutorial_splash)
  7.  [Animation](tutorial_animation)
