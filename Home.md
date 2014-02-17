@@ -4,53 +4,10 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ## Quick Jumps
 
-| [[Downloads]] | [[Tutorials]] |  [API Reference](#reference) | [[Pipeline]] | [Advanced Topics](#advanced) | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
+| [[Downloads]] | [[Tutorials]] |  [API Reference](#reference) | [[Pipeline]] | [[Advanced Topics]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
 
 ***
-
-<a name="tutorials" />
-## Tutorials
-
-####  Basic (Step by Step)
-
- 1.  [[ Scenes and Nodes ]]
- 2.  [Scripting](Scripting)
- 3.  [Scripting (Continued)](tutorial_scripting_2)
- 4.  [Creating a 2D Game](tutorial_2d)
- 5.  [GUI Introduction](tutorial_gui)
- 6.  [Creating a Splash Screen](tutorial_splash)
- 7.  [Animation](tutorial_animation)
- 8.  [Resources](tutorial_resources)
- 9.  [File System](tutorial_fs)
- 10.  [SceneMainLoop](tutorial_scene_main_loop)
- 11.  [Singletons (Autoload)](Singletons-(AutoLoad))
-
-#### Intermediate
-
- * [GUI Control Repositioning](tutorial_gui_repositioning)
- * [_GUI Skinning_](tutorial_gui_skinning)
- * [ _Physics Engine (2D)_](tutorial_physics_2d)
- * [_Cut-Out Animation_](tutorial_cutout)
- * [ _Creating a 3D game_](tutorial_3d) 
- * [_Using the AnimationTreePlayer_](tutorial_animation_tree)
- * [_Supporting Multiple Languages_](tutorial_localization)
- * [_Creating Resizable GUIs Efficiently_](tutorial_resizable_gui)
-
-#### Advanced
-
- * [_Servers (Low Levl API)_](tutorial_servers)
- * [_Paths_](paths)
- * [_Thread Safety_](thread_safety) - Using Multiple Threads.
- * [_Memory_](memory) - Memory model and administration.
-
-#### Editor Plug-Ins
-
- * [_Editor Plugin_](editor_plugin) - Writing an editor extension.
- * [_Editor Plugin_](editor_res_node) - Writing a Resource or Node editor extension.
- * [_Editor Import-Export_](editor_import) - Writing an editor import-export extension.
- * [_Editor Scene Loader_](editor_scene_loader) - Writing a scene format loader.
- * [_Editor 3D Import_](editor_import_3d) - Writing a script for customizing imported 3D scenes.
 
 <a name="reference" />
 ## Reference
@@ -69,29 +26,6 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  * [Shader](shader) - Built-in, portable, shader language.
  * [Locales](locales) - List of supported locale strings.
 
-<a name="asset_pipeline" />
-## Asset Pipeline
-
-#### Import
-
- * [Import Process](import_process) - The import process described.
- * [Importing Textures](import_textures) - Importing textures.
- * [_Importing 3D_](import_3d) - Importing 3D scenes.
- * [Importing Fonts](import_fonts) - Importing fonts.
- * [Importing Audio Samples](import_samples) - Importing audio samples.
- * [Importing Translations](import_translation) - Importing translations.
-
-#### Export
-
- * [Export](export) - Exporting Projects.
- * [One Click Deploy](one_click_deploy) - One Click Deploy.
- * [PC](export_pc) - Exporting for PC (Mac, Windows, Linux).
- * [Android](export_android) - Exporting for Android.
- * [_BlackBerry 10_](export_bb10) - Exporting for BlackBerry 10.
- * [iOS](export_ios) - Exporting for iOS.
- * [_NaCL_](export_nacl) - Exporting for Google Native Client.
- * [_HTML5_](export_html5) - Exporting for HTML5 (using asm.js).
- * [_Consoles_](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
 <a name="advanced" />
 ## Advanced Topics
