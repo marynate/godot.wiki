@@ -10,9 +10,6 @@ _At the moment documentation for Godot are migrating from http://www.godotengine
 
 
 ***
-## Godot History
-
-
 
 ***
 
