@@ -1,17 +1,20 @@
-#  Introduction 
+###  Introduction 
 
 Squirrel is a nice scripting language. It��s sort of a mix between Lua, Java and JavaScript and ends up being easy to learn for most programmers. It has more language features than GDScript but it��s also slower, more limited and not as well integrated. This guide will explain how Squirrel is integrated to Godot and all the quirks that are needed to know in order to use it properly.
 
-#  Enabling Squirrel 
+###  Enabling Squirrel 
 
 Squirrel may not be enabled by default in a Godot build. To enable it, execute SCons with the following parameters:
 
-`shell$ scons squirrel=yes `<target_binary>`
-#  Documentation 
+```
+shell$ scons squirrel=yes `<target_binary>
+```
+
+###  Documentation 
 
 Godot utilizes Squirrel 2.2. Documentation can be found at: [http://squirrel-lang.org/#{](http://squirrel-lang.org/%5C#documentation)documentation}
 
-#  Class Files 
+### Class Files 
 
 Unless writing a library, Godot expects a class for scripting an object. Since a Squirrel source file can contain many classes, the main class must be returned. The following is an example of extending a button:
 
