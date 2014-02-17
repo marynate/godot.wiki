@@ -12,7 +12,7 @@ shell$ scons squirrel=yes `<target_binary>
 
 ###  Documentation 
 
-Godot utilizes Squirrel 2.2. Documentation can be found at: [http://squirrel-lang.org/#{](http://squirrel-lang.org/%5C#documentation)documentation}
+Godot utilizes Squirrel 2.2. Documentation can be found at: [[http://squirrel-lang.org/#documentation]]
 
 ### Class Files 
 
@@ -137,7 +137,7 @@ Vector2
 
 ####  Rect2 
 
-��pos��, ��size�� and ��end�� are not available Use get_pos()/set_pos and get_size()/set_size().
+"pos", "size" and "end" are not available Use get_pos()/set_pos and get_size()/set_size().
 
 ####  Native Arrays 
 
@@ -187,12 +187,15 @@ Thread support in Squirrel is very poor. This is because of the stack-based natu
 
 ###  References 
 
-Godot has a built-in reference counted type used in conjunction with a template (objects that inherit the ��Reference�� class). Since Squirrel also uses reference counting, it becomes impossible for such types in godot to contain a script, because it would result in an un-breakable reference cycle. To avoid this, a Ref() class was created in Squirrel.
+Godot has a built-in reference counted type used in conjunction with a template (objects that inherit the "Reference" class). Since Squirrel also uses reference counting, it becomes impossible for such types in godot to contain a script, because it would result in an un-breakable reference cycle. To avoid this, a Ref() class was created in Squirrel.
 
 When calling Godot API functions, returned references are wrapped inside Ref() transparently, but the problem arises when creating a Reference-derived object from the code. In such cases, the reference must be wrapped manually like this:
 
-`<code>`local f = Ref( File() )
-local err = f.open("hello.txt",File.READ)`</code>`
+```
+local f = Ref( File() )
+local err = f.open("hello.txt",File.READ)
+```
+
 Anything not a reference that inherits from Object can be freed manually by calling .free(), just like in GDScript.
 
 ###  Unicode 
@@ -217,7 +220,7 @@ Execute a squirrel script file and return whatever the file returns. Not recomme
 
 ####  nativeref(var) 
 
-Convert any squirrel type to an engine type. When this type returns to squirrel, it��s converted back. This is useful to add to Godot callbacks to ensure that the datatype is not converted.
+Convert any squirrel type to an engine type. When this type returns to squirrel, it's converted back. This is useful to add to Godot callbacks to ensure that the datatype is not converted.
 
 ####  unicode_split(string) 
 
