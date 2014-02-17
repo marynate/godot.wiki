@@ -22,11 +22,11 @@ Typically, every object in Godot (Node, Resource, or anything else) can export p
 The resource properties can reference resources in two ways, *external* (on disk) or *built-in*. 
 To be more specific, here's a [Texture](class_list/texture) in a [Sprite](class_list/sprite) node:
 
-![](spriteprop.png)
+[[/images/spriteprop.png]]
 
 Pressing the the ">" button the right side of the preview, allows to view and edit the resources properties. One of the properties (path) shows where did it come from. In this case, it came from a png image.
 
-![](resourcerobi.png)
+[[/images/resourcerobi.png]]
 
 When the resource comes from a file, it is considered an *external* resource. If the path property is erased (or never had a path o begin with), it is then considered a built-in resource. 
 

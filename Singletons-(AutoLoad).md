@@ -30,7 +30,7 @@ Autoload can be a scene, or a script that inherits from Node (a Node will be cre
 
 Each autoload needs a name, this name will be the node name, and the node will be always added to the root viewport before any scene is loaded.
 
-![](singleton.png)
+[[/images/singleton.png]]
 
 This means, that a for a singleton named "playervariables", any node can access it by requesting:
 
@@ -51,16 +51,16 @@ Two scenes are present, scene_a.scn and scene_b.scn on an otherwise empty projec
 
 First of all, create a global.gd script. The easier way to create a resource from scratch is from the resources tab:
 
-![](newscript.png)
+[[/images/newscript.png]]
 
 Save the script to a file global.gd:
 
-![](saveasscript.png)
+[[/images/saveasscript.png]]
 
 
 The script should be opened in the script editor. Next step will be adding it to autoload, for this, go to: Scene -> Project Settings -> AutoLoad and add a new autoload with name "global" that points to this file:
 
-![](addglobal.png)
+[[/images/addglobal.png]]
 
 Now, when any scene is run, the script will be always loaded.
 So, going back to it, In the _ready() function, the current scene will be fetched. Both the current scene and global.gd are children of root, but the autoloaded nodes are always first. This means that the last child of root is always the loaded scene.

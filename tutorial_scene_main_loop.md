@@ -51,7 +51,7 @@ While other viewports can be created in the scene (for split-screen effects and 
 When a node is connected, directly or indirectly, to the root viewport, it becomes part of the active scene. 
 This means that, as explained in previous tutorials, will get the _enter_scene() and _ready() callbacks (as well as _exit_scene()).
 
-![](activescene.png)
+[[/images/activescene.png]]
 
 When nodes become active (inside the scene), they get access to everything they need to process, get input, display 2D and 3D, notifications, play sound, groups, etc. When they are removed from the active scene, they lose it.
 
@@ -59,7 +59,7 @@ When nodes become active (inside the scene), they get access to everything they 
 
 Most node operations in Godot, such as drawing 2D, processing or getting notifications are done in tree order. This means that parents and siblings with less order will get notified before the current node.
 
-![](toptobottom.png)
+[[/images/toptobottom.png]]
 
 ### "Becoming Active" In Detail
 

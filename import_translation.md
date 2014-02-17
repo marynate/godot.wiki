@@ -37,7 +37,7 @@ The import dialog takes a .csv file in the previously described format and gener
 
 Selecting a .csv file autodetects the languages from the first row. and determines which column represents which language. It is possible to change that manually, by selecting the language for each column.
 
-![](trans.png)
+[[/images/trans.png]]
 
 The import dialog also can add the translation to the list of translations to load when the game runs, specified in engine.cfg (or the project properties). Godot allows to load and remove translations at runtime, too.
 

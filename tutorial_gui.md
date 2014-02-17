@@ -40,7 +40,7 @@ Additionally, even though Godot comes with dozens of controls for different purp
 
 To begin, create a single-node scene. The node is of type "Control" and has a certain area of the screen in the 2D editor, like this:
 
-![](singlecontrol.png)
+[[/images/singlecontrol.png]]
 
 Add a script to that node, with the following code:
 

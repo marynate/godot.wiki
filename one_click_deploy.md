@@ -14,7 +14,7 @@ Some platforms (at the time of this writing, only Android and Blackberry 10) can
  3.  Connect the device..
  4.  And Voila!
 
-![](oneclick.png)
+[[/images/oneclick.png]]
 
 Click once.. and deploy!
 

@@ -42,11 +42,11 @@ This tutorial will begin by scripting a simple GUI scene. Use the add node dialo
 
 It should look like this in the scene tree:
 
-![](scriptscene.png)
+[[/images/scriptscene.png]]
 
 And try to make it look like this in the 2D editor, so it makes sense:
 
-![](scriptsceneimg.png)
+[[/images/scriptsceneimg.png]]
 
 Finally, save the scene, a fitting name could be "sayhello.scn"
 
@@ -54,18 +54,18 @@ Finally, save the scene, a fitting name could be "sayhello.scn"
 
 Select the Panel node, then press the "Add Script" Icon as follows:
 
-![](addscript.png)
+[[/images/addscript.png]]
 
 The script creation diallog will popup. This dialog allows to select the language, class name, etc. 
 GDScript does not use class names in script files, so that field is not editable.
 The script should inherit from "Panel" (as it is meant to extend the node, which is of Panel type, this is automatically filled anyway).
 Select the filename for the script (if you saved the scene previously, one will be automatically generated as sayhello.gd) and push "Create":
 
-![](scriptcreate.png)
+[[/images/scriptcreate.png]]
 
 Once this is done, the script will be created and added to the node. You can see this both as an extra icon in the node, as well as in the script property:
 
-![](scriptadded.png)
+[[/images/scriptadded.png]]
 
 
 To edit the script, pushing the icon above should do it (although, the UI will take you directly to the Script editor screen). So, here's the template script:
@@ -80,7 +80,7 @@ Signals are used mostly in GUI nodes, (although other nodes have them too). Sign
 
 There is a GUI for connecting signals, just select the node and press the "Signals" button:
 
-![](signals.png)
+[[/images/signals.png]]
 
 Which will show the list of signals a Button can emit.
 
@@ -131,7 +131,7 @@ func _ready():
 
 Running the scene should have the expected result when pressing the button:
 
-![](scripthello.png)
+[[/images/scripthello.png]]
 
 
 

@@ -13,20 +13,20 @@ Following is a file with the assets that will be used:
 
 Create a scene with screen resolution 800x450, and set it up like this:
 
-![](robisplashscene.png)
-![](robisplashpreview.png)
+[[/images/robisplashscene.png]]
+[[/images/robisplashpreview.png]]
 
 The nodes 'background" and "logo" are of [TextureFrame](class_list/textureframe) type. These have a special property for setting the texture to be displayed, just load the corresponding file.
 
-![](texframe.png)
+[[/images/texframe.png]]
 
 The node "start" is a [TextureButton](class_list/texturebutton), it takes several images for different states, but only the normal and pressed will be supplied in this example:
 
-![](texbutton.png)
+[[/images/texbutton.png]]
 
 Finally, the node "copyright" is a [Label](class_list/label). Labels can be set a custom font by editing the following property:
 
-![](label.png)
+[[/images/label.png]]
 
 As a side note, the font was imported from a TTF, there is a [specific tutorial](import_fonts) for importing fonts.
 

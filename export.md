@@ -30,7 +30,7 @@ After many attempts at different export workflows, the current one has worked th
 
 To open the export dialog, just click the "Export" Button:
 
-![](export.png)
+[[/images/export.png]]
 
 The dialog will open, showing all the supported export platforms:
 
@@ -49,7 +49,7 @@ Apart from setting up the platform, the export templates must be installed to be
 Once downloaded, they can be installed using the "Install Export Templates" option in the editor:
 
 
-![](exptemp.png)
+[[/images/exptemp.png]]
 
 ### Export Mode
 
@@ -62,7 +62,7 @@ When exporting, Godot makes a list of all the files to export and then creates t
 
 *  Export only selected resources (+custom filter)
 
-![](expres.png)
+[[/images/expres.png]]
 
 #### Export every single file
 
@@ -77,7 +77,7 @@ Only resources are exported. For most projects, this is enough. However many dev
 Only select resources from a list are exported. This is probably overkill for most projects, but in some cases it is justified (usually huge projects). This mode offers total control of what is exported. Individual resources can be selected and dependency detection is performed to ensure that everything needed is added. As a plus, this mode allows to "Bundle" scenes and dependencies into a single file, which is *really* useful for games distributed on optical media.
 
 
-![](expselected.png)
+[[/images/expselected.png]]
 
 
 

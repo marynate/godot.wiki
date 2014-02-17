@@ -11,29 +11,29 @@ To begin, let's just use the scene from the previous tutorial (splash screen). T
 
 First of all, add an [AnimationPlayer](class_list/animationplayer) node to the scene, make it a child of bg (the root node):
 
-![](animplayer.png)
+[[/images/animplayer.png]]
 
 When a node of this type is selected, the animation editor panel will appear:
 
-![](animpanel.png)
+[[/images/animpanel.png]]
 
 So, it's time to create a new animation! Press the new animation button and name the animation "intro".
 
-![](animnew.png)
+[[/images/animnew.png]]
 
 After the animation has been created, then it's time to edit it, by pressing the "edit" button:
 
-![](animedit.png)
+[[/images/animedit.png]]
 
 ### Editing the Animation
 
 Now this is when the magic happens! Several things happen when the "edit" button is pressed, the first one is that the animation editor appears above the animation panel. 
 
-![](animeditor.png)
+[[/images/animeditor.png]]
 
 But the second, and most important, is that the property editor enters into "animation editing" mode. In this mode, a key icon appears next to every property of the property editor. This means that, in Godot, *any property of any object* can be animated:
 
-![](propertykeys.png)
+[[/images/propertykeys.png]]
 
 
 ### Making the Logo Appear
@@ -41,15 +41,15 @@ But the second, and most important, is that the property editor enters into "ani
 Next, the logo will appear from the top of the screen. After selecting the animation player, the editor panel will stay visible until manually hidden (or the animation node is erased). Taking advantage of this, select the "logo" node and go to the "pos" property, move it up, to position: 114,-400.
 Once in this position, press the key button next to the property:
 
-![](keypress.png)
+[[/images/keypress.png]]
 
 As the track is new, a dialog will appear asking to create it. Confirm it!
 
-![](addtrack.png)
+[[/images/addtrack.png]]
 
 And the keyframe will be added in the animation player editor:
 
-![](keyadded.png)
+[[/images/keyadded.png]]
 
 Second, move the editor cursor to the end, by clicking here:
 
@@ -57,13 +57,13 @@ Second, move the editor cursor to the end, by clicking here:
 
 Change the logo position to 114,0 and a keyframe again. With two keyframes, the animation happens.
 
-![](animation.png)
+[[/images/animation.png]]
 
 Pressing Play on the animation panel will make the logo descend. To test it by running the scene, the autoplay button can tag the animation to start automatically when the scene starts:
 
-![](autoplay.png)
+[[/images/autoplay.png]]
 
 And finally, when running the scene, the animation should look like this:
 
-![](out.gif)
+[[/images/out.gif]]
 

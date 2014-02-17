@@ -19,7 +19,7 @@ The drawback of this process is that fonts must be pre-imported in the specific 
 
 Fonts are imported via the Font import dialog. The dialog will ask for a font, a size, some options and a target resource fie to save.
 
-![](fontimport.png)
+[[/images/fontimport.png]]
 
 The dialog is fully dynamic, which means that any change will be reflected in the font preview window. The user ccan tweak almost every parameter and get instant feedback on how the font will look.
 
@@ -35,19 +35,19 @@ It is possible to add more space for:
 
 *  Top and Bottom margins, this changes the spacing between lines as well as the space between the top and bottom lines and the borders.
 
-![](fontspacing.png)
+[[/images/fontspacing.png]]
 
 #### Shadows & Outline
 
 Fonts can be added a shadow. For this, the font is drawn again below on a different color and the blurred with a gaussian kernel of different sizes. The resulting shadow can be adjusted with an exponential function to make it softer or more like an outline. A second shadow is also provided to create some added effects, like a bump or outline+shadow.
 
-![](shadowoutline.png)
+[[/images/shadowoutline.png]]
 
 #### Gradients
 
 Gradients are also another of the visual effects that graphic designers often use. To show how much we love them, we added those too. Gradients can be provided as a simple curve between two colors, or a special png file with a hand drawn gradient.
 
-![](fontgradients.png)
+[[/images/fontgradients.png]]
  
 #### Internationalization
 
