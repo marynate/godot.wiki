@@ -15,7 +15,7 @@ When a resource is loaded from disk, **it is always loaded once**. That means, i
 
 Typically, every object in Godot (Node, Resource, or anything else) can export properties, properties can be of many types (like a string, integer, Vector2, etc) and one of those types can be a resource. This means that both nodes and resources can contain resources as properties. To make it a litle more visual:
 
-![](nodes_resources.png)
+[[/images/nodes_resources.png]]
 
 ### External vs Built-In
 

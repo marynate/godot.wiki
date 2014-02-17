@@ -68,8 +68,8 @@ Add a script to that node, with the following code:
 
 Then run the scene. When the rectangle is clicked/taped, it will go from blue to red. That synnergy between the events and drawing is pretty much how most controls work internally. 
 
-![](ctrl_normal.png)
-![](ctrl_tapped.png)
+[[/images/ctrl_normal.png]]
+[[/images/ctrl_tapped.png]]
 
 ### UI Complexity
 

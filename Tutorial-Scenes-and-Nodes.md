@@ -125,7 +125,7 @@ To access that dialog, simply go to Scene -> Project Settings.
 
 Once the window opens, the task will be to select a main scene. This can be done easily by changing the application/main_scene property and selecting 'hello.scn'.
 
-![](main_scene.png)
+[[/images/main_scene.png]]
 
 With this change, pressing the regular Play button (or F5) will run the project, no matter which scene is being edited.
 

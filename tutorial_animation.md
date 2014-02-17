@@ -53,7 +53,7 @@ And the keyframe will be added in the animation player editor:
 
 Second, move the editor cursor to the end, by clicking here:
 
-![](move_cursor.png)
+[[/images/move_cursor.png]]
 
 Change the logo position to 114,0 and a keyframe again. With two keyframes, the animation happens.
 

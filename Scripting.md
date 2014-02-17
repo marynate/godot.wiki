@@ -70,7 +70,7 @@ Once this is done, the script will be created and added to the node. You can see
 
 To edit the script, pushing the icon above should do it (although, the UI will take you directly to the Script editor screen). So, here's the template script:
 
-![](script_template.png)
+[[/images/script_template.png]]
 
 There is not much in there. The "_ready()" function is called when the node (and all it's children) entered the active scene. (Remember, It's not a constructor, the constructor is "_init()" ). 
 
@@ -84,7 +84,7 @@ There is a GUI for connecting signals, just select the node and press the "Signa
 
 Which will show the list of signals a Button can emit.
 
-![](button_connections.png)
+[[/images/button_connections.png]]
 
 But this example will not use it. We don't want to make things *too* easy. So please close that screen!
 In any case, at this point it is clear that that we are interested in the "pressed" signal, so instead of doing it with the visual interface, the connection will be done using code. 

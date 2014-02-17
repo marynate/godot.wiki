@@ -34,11 +34,11 @@ To open the export dialog, just click the "Export" Button:
 
 The dialog will open, showing all the supported export platforms:
 
-![](export_dialog.png)
+[[/images/export_dialog.png]]
 
 The default options are often enough to export, so tweaking them is not necessary until it's needed. However, many platforms require additional tools (SDKs) to be installed to be able to export. Additionally, Godot needs exports templates installed to create packages. The export dialog will complain when something is missing and will not allow the user to export for that platform until he or she resolves it:
 
-![](export_error.png)
+[[/images/export_error.png]]
 
 At thas time, the user is expected to come back to the wiki and follow instructions on how to properly set up that platform.
 

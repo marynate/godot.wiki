@@ -16,10 +16,10 @@ For the sake of the old times, the game will be in 640x400 pixels resolution. Th
 
 Create a [Node2D](class_list/node2d) node for the project root. Node2D is the base type for the 2D engine. After this, add some sprites ([Sprite](class_list/sprite) node) and set each to the corresponding texture. The final scene layour should look similar to this (note: the ball is in the middle!):
 
-![](pong_layout.png)
+[[/images/pong_layout.png]]
 
 The scene tree should, then look similar to this:
-![](pong_nodes.png)
+[[/images/pong_nodes.png]]
 
 Save the scene as "pong.scn" and set it as the main scene in the project properties. 
 
