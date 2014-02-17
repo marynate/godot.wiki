@@ -1,4 +1,3 @@
-# Simple 2D Game (Pong!)
 
 ### Pong
 In this simple tutorial, a basic game of Pong will be created. There are plenty of more complex examples in the demos included with the engine, but this should get introduced to basic functionality for 2D Games.
@@ -39,58 +38,56 @@ On it, add 4 actions: "left_move_up","left_move_down","right_move_up","right_mov
 
 Create a script for the root node of the scene and open it (should have been explained in the previous tutorial!). The script will inherit Node2D:
 
-	:::python
-	extends Node2D
+```python
+extends Node2D
 	
-	func _ready():
-		pass
-	
+func _ready():
+	pass
+```
 
 
 In the constructor, two things will be done. The first is to enable processing, and the second to store some useful values. Such values are the dimensions of the screen and the pad:
 
-	:::python
+```python
 	
-	extends Node2D
+extends Node2D
 	
-	var screen_size
-	var pad_size
+var screen_size
+var pad_size
 	
-	func _ready():
-		screen_size = get_viewport_rect().size
-		pad_size = get_node("left").get_texture().get_size()
-		set_process(true)
-	
-
-
+func _ready():
+	screen_size = get_viewport_rect().size
+	pad_size = get_node("left").get_texture().get_size()
+	set_process(true)
+```	
 
 Then, some variables used for in-game will be added:
 
-	:::python
+```python
 	
-	#speed of the ball (in pixels/second0
-	var ball_speed = 80
-	#direction of the ball (normal vector)
-	var direction = Vector2(-1,0)
-	#constant for pad speed (also in pixels/second)
-	const PAD_SPEED = 150
-	
+#speed of the ball (in pixels/second0
+var ball_speed = 80
+#direction of the ball (normal vector)
+var direction = Vector2(-1,0)
+#constant for pad speed (also in pixels/second)
+const PAD_SPEED = 150
+```	
 
 
 Finally, the process function:
 
-	:::python
-	func _process(delta):
-
+```python
+func _process(delta):
+```
 
 Get some useful values for computation. The first is the ball position (from the node), the second is the rectangles (Rect2) of the pads. Sprites by defaut center the textures, so a small adjustment of size/2 must be added.
 
-	:::python
+```python
 	
 		var ball_pos = get_node("ball").get_pos()
 		var left_rect = Rect2( get_node("left").get_pos() - pad_size/2, pad_size )
 		var right_rect = Rect2( get_node("right").get_pos() - pad_size/2, pad_size )
-
+```
 
 Since the ball pos was obtained, integrating it should be simple:
 
