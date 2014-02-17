@@ -7,7 +7,7 @@ _List commercial games made with Godot Engine_
 _List official provided demos_
 
 <a name="community" />
-### Community Games/Demos
+### Community Games and Demos
 
 * [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) [_Download_](http://calumk.com/custom/PoppyBalloon/Flappy.zip)
 
