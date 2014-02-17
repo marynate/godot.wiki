@@ -12,6 +12,6 @@ In fact, Godot was just a code-name for what would be something else, a more gen
 >
 In a bizarre twist of fate, at some point and well into the development of the engine, we played a video game with a character that formed that connection (bonus points to anyone who figures it out), so the engine is also named in honor to that. This is good, because the original Godot was never supposed to arrive (well, that’s one interpretation..).
 
-source: [Godot History in Images!](http://www.godotengine.org/wp/?p=91)
+
 * **Q**  
 A
