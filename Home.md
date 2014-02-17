@@ -26,8 +26,3 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  * [Shader](shader) - Built-in, portable, shader language.
  * [Locales](locales) - List of supported locale strings.
 
-
-<a name="advanced" />
-## Advanced Topics
-
-[Advanced Topics](advanced) - (C++ Programming, File Formats, Porting, etc).
