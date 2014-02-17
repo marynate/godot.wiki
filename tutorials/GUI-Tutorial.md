@@ -1,4 +1,3 @@
-
 ### Introduction
 
 If there is something that most programmers hate with passion, that is programming graphical user interfaces (GUIs). It's boring, tedious and unchallenging. Several aspects make matters worse such as:
