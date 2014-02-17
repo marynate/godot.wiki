@@ -4,7 +4,7 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
 
 ## Quick Jumps
 
-| [FAQ](faq)| [Download](#download) | [Tutorials](#tutorials) |  [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced](#advanced) | [Scripts](scripts) |
+| [FAQ](faq)| [Download](#download) | [Tutorials](#tutorials) |  [Reference](#reference) | [Asset Pipeline](#asset_pipeline) | [Advanced Topics](#advanced) | [[Scripts DB]] |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 ***
@@ -123,6 +123,6 @@ _At the moment documentation for Godot are migrated from http://www.godotengine.
  * [_Consoles_](export_consoles) - Exporting for consoles (PS3, PSVita, etc).
 
 <a name="advanced" />
-## Advanced
+## Advanced Topics
 
 [Advanced Topics](advanced) - (C++ Programming, File Formats, Porting, etc).
