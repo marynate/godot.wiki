@@ -1,4 +1,3 @@
-# GUI Tutorial
 
 ### Introduction
 
@@ -44,26 +43,26 @@ To begin, create a single-node scene. The node is of type "Control" and has a ce
 
 Add a script to that node, with the following code:
 
-	:::python
-	
-	extends Control
-	
-	var tapped=false
-	
-	func _draw():
-	
-		var r = Rect2( Vector2(), get_size() )
-		if (tapped):
-			draw_rect(r, Color(1,0,0) )
-		else:
-			draw_rect(r, Color(0,0,1) )
-	
-	func _input_event(ev):
-	
-		if (ev.type==InputEvent.MOUSE_BUTTON and ev.pressed):
-			tapped=true
-			update()
-	
+```python
+
+extends Control
+
+var tapped=false
+
+func _draw():
+
+	var r = Rect2( Vector2(), get_size() )
+	if (tapped):
+		draw_rect(r, Color(1,0,0) )
+	else:
+		draw_rect(r, Color(0,0,1) )
+
+func _input_event(ev):
+
+	if (ev.type==InputEvent.MOUSE_BUTTON and ev.pressed):
+		tapped=true
+		update()
+```
 
 
 Then run the scene. When the rectangle is clicked/taped, it will go from blue to red. That synnergy between the events and drawing is pretty much how most controls work internally. 
