@@ -39,7 +39,7 @@ Finally, squirrel scripts must be saved with the .nut or .sq extensions (both ar
 
 Other scripts can be included with the include() directive. Full and relative paths are supported. When included, the classes and globals are moved to the root table, so they become immediately available. Constants, however, are only inlined in the current class on load, so Squirrel does not make them available. Example of including scripts:
 
-`<``
+```
 include("my_button.nut") # // relative to current script, expected to be in the same path
 include("res://buttons/my_button.nut") // using resource path
 ```
@@ -60,7 +60,8 @@ Built-In Types in Squirrel are passed by reference (unlike by value like in GD).
 
 InputEvent is a single datatype and contains everything. Use only the fields meant for the event type:
 
-`<code>`//for mouse motion and button
+```
+//for mouse motion and button
 int mouse_x
 int mouse_y
 int mouse_button_mask
@@ -115,7 +116,9 @@ int screen_index
 //action
 
 int action_id
-bool action_pressed`</code>`
+bool action_pressed
+```
+
 ####  Matrix3 
 
 x,y,z member vectors are not available. Use get_row() and set_row() instead. Individual float values of the matrix are available as swizzle masks such as xxy, xyz, zzx, etc.
@@ -124,13 +127,13 @@ Additional in-place versions of some functions are available: transpose(), inver
 
 ####  Transform 
 
-��basis�� and ��origin�� members are not available. Use get_basis()/set_basis() and get_origin()/set_origin() instead. Additional in-place versions of some functions are available: invert(), affine_invert(), orthonormalize(), rotate(), translate(), scale().
+"basis" and "origin" members are not available. Use get_basis()/set_basis() and get_origin()/set_origin() instead. Additional in-place versions of some functions are available: invert(), affine_invert(), orthonormalize(), rotate(), translate(), scale().
 
 Vector2
 
 ####  Plane 
 
-��normal�� member vector is not available. Use get_normal(), set_normal() instead.
+"normal" member vector is not available. Use get_normal(), set_normal() instead.
 
 ####  Rect2 
 
@@ -156,23 +159,28 @@ _get and _set are reserved in Squirrel, for overriding Godot Object property get
 
 Simple exporting of members (so far only integer, floating point and string are supported) is supported by the @export extension. It is used like this:
 
-`<code>`class MyButton extends Button {
+```
+class MyButton extends Button {
 
     aprop=1 // @export
     bprop=2.0 // @export
     cprop="3" // @export
 
     //these will be available to the property editor, and will be loaded/saved with the scene.
-}`</code>`
+}
+```
+
 ###  Always Enabled Scripts 
 
 Scripts are not enabled in the editor by default. To enable a script always, add an @always_enabled comment. Example:
 
-`<code>`//@always_enabled
+```
+//@always_enabled
 
 class MyButton extends Button {
 
-...`</code>`
+...
+```
 ###  Threads 
 
 Thread support in Squirrel is very poor. This is because of the stack-based nature of the language implementation. Since godot can run in multiple threads, it will forcibily lock the whole VM when accessed from multiple threads, which will result in degraded performance. Creating user threads in Squirrel is definitely not recomended, as it may completely lock the main thread.
