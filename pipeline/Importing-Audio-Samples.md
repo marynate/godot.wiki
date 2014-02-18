@@ -1,4 +1,3 @@
-
 #### Why Importing?
 
 Importing Audio Samples into the game engine is a process that should be easier than it really is. Most readers are probably thinking "Why not just copying the .wav files to a folder inside the project and be over with it?".
@@ -18,7 +17,7 @@ This results in extremely large files to integrate more often than desired, with
 
 First of all, it is important to know that Godot has an internal reverb generator. Sound effects can go to four different setups (small, medium and large room as well as hall), with different send amounts. This saves sfx artists the need to add reverb to the sound effects, reducing their size greatly and ensuring correct trimming. Say no to SFX wit baked reverb!
 
-{{ ::reverb.png?nolink |}}
+[[/images/reverb.png]]
 
 Another common problem is that, while it's useful for working inside a DAW, high dynamic range (24 bits) and high sampling rate (96khz) is completely unnecessary for use in a game, as there is no [audible difference](http://www.youtube.com/watch?v=cIQ9IXSUzuM). If positional sound is going to be used (for 2D and 3D), the panning and stereo reverb will be provided by the engine, so there is little need for stereo sound. How does this affect the resource usage? Look at the following comparison:
 
@@ -37,7 +36,7 @@ One last issue that happens often is that the waveform files received have silen
 
 Godot has a simple screen for importing audio samples to the engine. SFX artists only have to save the .wav files to a folder outside the project, and the import dialog will fix the files for inclusion, as well as doing it automatically every time they are modified and re-imported.
 
-[[importaudio.png]]
+[[/images/importaudio.png]]
 
 In this screen, the quality of the audio can be limited to what is needed, and trimming is done automatically. As a plus, several samples can be loaded and batch-converted, just like textures.
 
