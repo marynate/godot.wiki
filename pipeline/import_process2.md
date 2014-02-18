@@ -1,4 +1,3 @@
-## The Import Process
 
 ### What is it for?
 
