@@ -28,18 +28,18 @@
 
 #### Advanced
 
- * [Servers (Low Levl API)](Servers Tutorial)
- * [_Paths_](paths)
+ * [[Servers (Low Levl API)]]
+ * [[Paths]]
  * [[Thread Safety]] - Using Multiple Threads.
  * [[Memory]] - Memory model and administration.
 
 #### Editor Plug-Ins
 
- * [_Editor Plugin_](editor_plugin) - Writing an editor extension.
- * [_Editor Plugin_](editor_res_node) - Writing a Resource or Node editor extension.
- * [_Editor Import-Export_](editor_import) - Writing an editor import-export extension.
- * [_Editor Scene Loader_](editor_scene_loader) - Writing a scene format loader.
- * [_Editor 3D Import_](editor_import_3d) - Writing a script for customizing imported 3D scenes.
+ * [[Editor Plugin]] - Writing an editor extension.
+ * [[Editor Plugin]] - Writing a Resource or Node editor extension.
+ * [[Editor Import-Export]] - Writing an editor import-export extension.
+ * [[Editor Scene Loader]] - Writing a scene format loader.
+ * [[Editor 3D Import]] - Writing a script for customizing imported 3D scenes.
 
 <a name="community" />
 ### Community Tutorials
