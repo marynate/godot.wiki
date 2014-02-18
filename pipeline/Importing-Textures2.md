@@ -1,59 +1,57 @@
-# Importing Textures
 
-## Rationale
+### Rationale
 
 
-### What For?
+#### What For?
 
 Godot can work with images directly on the filesystem and open them just like any other resource. So the first issue that comes to mind is.. is it worth it? When developing 2D games specially, there's no denying that having the image files around in the filesystem in their standard formats (png, jpg, etc) is nice and useful.
 
 Still, there are many advantages to using the texture importer. For 3D it's done automatically when importing models, but in 2D it must be done by hand. The following sections will illustrate scenarios for using the texture importer.
 
-### Do it Later..
+#### Do it Later..
 
 Remember that by default, Godot ignores the extension of the referenced files. this allows to replace the images in standard formats by engine .tex files at a later time and nothing is lost.
 
-## Common Problems
+### Common Problems
 
 Several problems arise from trying to use standard image formats:
 
-### Lack of MipMaps
+#### Lack of MipMaps
 
 Images in 3D hardware are scaled with a (bi)linear filter, but this method has limitations. When images are shrunk too much, two problems arise:
 
 *  __Aliasing__: Pixels are skipped too much, and the image shows discontinuities. This decrases quality.
-
 *  __Cache Misses__: Pixels being read are too far apart, so texture cache reads a lot more data than it should. This decreases performance.
 
 (Todo, find image sample of why it looks bad)
 
 To solve this, mipmaps are created. Mipmaps are versions of the image shrunk by half in both axis, recursively, until the image is 1 pixel of size. When the 3D hardware needs to shrink the image, it finds the largest mipmap it can scale from, and scales from there. This improves performance and image quality.
-{{ ::mipmaps.png?200 |}}
+[[/images/mipmaps.png]]
 Godot automatically creates mipmaps upon load for standard image files. This process is time consuming (although not much) and makes load times a little worse. Pre-importing the textures allows the automatic generation of mipmaps.
 
 
-### Unwanted MipMaps
+#### Unwanted MipMaps
 
 Remember the previous point about mipmaps? Yes, they are cool, but mobile GPUs only support them if the textures are in power of 2 dimensions (ie 256x256 or 512x128). In these platforms, Godot will stretch and enlarge the texture to the closest power of 2 size and then generate the mipmaps. This process takes more of a performance hit and it might degrade the quality a little more.
 
 Because of this, there are some scenarios when it may be desirable to not use them, and just use a linear filter. One of them is when working with graphical user interfaces (GUIs). Usually they are made of large images and don't stretch much. Even if the screen resolution is in a larger or smaller value than original art, the amount of stretch is not as much and the art can retain the quality. Pre-importing the textures also allows the disabling of mipmap generation.
 
 
-### Blending Artifacts
+#### Blending Artifacts
 
 The [blending equation](http://en.wikipedia.org/wiki/Alpha_compositing) used by applications like Photoshop is too complex for real-time. There are better approximations such as [pre-multiplied alpha](http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx?Redirected=true), but they impose more stress in the asset pipeline. In the end, we are left with textures that have artifacts in the edges, because apps such as Photoshop store white pixels in completely transparent areas. Such white pixels end up showing thanks to the texture filter.
 
 Godot has an option to fix the edges of the image (by painting invisible pixels the same color as the visible neighbours):
 
-{{ ::fixedborder.png |}} 
+[[/images/fixedborder.png]]
 
 However, this must be done every time the image changes. Pre-Importing the textures makes sure that every time the original file changes, this artifact is fixed upon automatic re-import.
 
-### Texture Flags
+#### Texture Flags
 
 Textures have flags. The user can choose for them to repeat or clamp to edges (when UVs exceed the 0,0,1,1 boundary). The magnifying filter can also be turned off (for a Minecraft-like effect). Such values can not be edited in standard file formats (png, jpg, etc), but can be edited and saved in Godot .tex files. Then again, the user may not want to change the values every time the texture changes. Pre-Importing the textures also takes care of that.
 
-### Texture Compression
+#### Texture Compression
 
 Asides from the typical texture compression, which saves space on disk (.png, jpg, etc), there are also texture compression formats that save space in memory (more specifically video memory. This allows to have much better looking textures in games without running out of memory, and decrease memory bandwidth when reading them so they are a big plus. 
 
@@ -67,7 +65,7 @@ However, again, the fact that it saves space and improves performance may make u
 The 3D scene importer always imports textures with this option turned on.
 
 
-### Atlases
+#### Atlases
 
 Remember how mobile GPUs have this limitation of textures having to be in power of 2 sizes to be able to generate mimpmaps for optimum stretching? What if we have a lot of images in different random sizes?
 All will have to be scaled and mipmapped when loaded (using more CPU and memory) or when imported (using more memory). This is probably still ok, but there is a tool that can help improve this situation.
@@ -78,79 +76,79 @@ Atlases can be a nice solution to save some space on GUI or 2D artwork by packin
 
 As a small plus, atlases can decrease the amount of "state changes" when drawing. If a lot of objects that are drawn using several different textures are converted to atlas, then the texture rebinds per object will go from dozens or hundreds to one. This will give the performance a small boost.
 
-### Artists use PSD
+#### Artists use PSD
 
 Still wondering whether to use the texture importer or not? Remember that in the end, artists will often use Photoshop anyway, so it may be wiser to just let the import subsystem to take care of importing and converting the PSD files instead of asking the artist to save a png and copy it to the project every time.
 
-# Texture Importer
+### Texture Importer
 
-### Pre-Importing
+#### Pre-Importing
 
 Finally! It's time to take a look at the texture importer. There are 3 options in the import menu. They are pretty much (almost) the same dialog with a different set of defaults.
 
-{{ ::importtex.png |}}
+[/images/importtex.png]]
 
 When selected, the texture import dialog will appear. This is the default one for 2D textures:
 
-{{ ::import_images.png |}}
+[/images/import_images.png]]
 
 Each import option has a function, explained as follows:
 
-### Source Texture(s):
+#### Source Texture(s):
 
 One or more source images can be selected from the same folder (this importer can do batch-conversion). This can be from inside or outside the project.
 
-### Target Path:
+#### Target Path:
 
 A destination folder must be provided. It must be inside the project, as textures will be converted and saved to it. Extensions will be changed to .tex (Godot resource file for textures), but names will be kept.
 
-### Texture Format:
+#### Texture Format:
 
 This combo allows to change the texture format (compression in this case):
 
-{{ ::compressopts.png |}}
+[/images/compressopts.png]]
 
-Each of the four options described in this table together with their advantages and disadvantages ({{::good.png?nolink|}}=Best, {{::bad.png?nolink|}}=Worst):
+Each of the four options described in this table together with their advantages and disadvantages [[/images/good.png]]=Best, [[/images/bad.png]]=Worst):
 
- |                                                                                                                                                  | Uncompressed | Compress Lossless (PNG) | Compress Lossy (WebP) | Compress VRAM | 
- |                                                                                                                                                  | ------------ | ----------------------- | --------------------- | ------------- | 
- | Description | Stored as raw pixels | Stored as PNG | Stored as WebP | Stored as S3TC/BC,PVRTC/ETC, depending on platform|                       
- | Size on Disk | {{:bad.png|}}Large | {{::regular.png?nolink|}}Small | {{::good.png?nolink|}}Very Small | {{::regular.png?nolink|}}Small |        
- | Memory Usage | {{:bad.png|}}Large | {{:bad.png|}}Large | {{:bad.png|}}Large | {{::good.png?nolink|}}Small |                                     
- | Performance | {{::regular.png?nolink|}}Normal | {{::regular.png?nolink|}}Normal | {{::regular.png?nolink|}}Normal | {{::good.png?nolink|}}Fast |
- | Quality Loss | {{::good.png?nolink|}}None | {{::good.png?nolink|}}None | {{::regular.png?nolink|}}Slight | {{:bad.png|}}Moderate |              
- | Load Time | {{::regular.png?nolink|}}Normal | {{:bad.png|}}Slow | {{:bad.png|}}Slow | {{::good.png?nolink|}}Fast |                              
+|                   | Uncompressed | Compress Lossless (PNG) | Compress Lossy (WebP) | Compress VRAM | 
+|-------------------| ------------ | ----------------------- | --------------------- | ------------- | 
+| **Description**   | Stored as raw pixels | Stored as PNG | Stored as WebP | Stored as S3TC/BC,PVRTC/ETC, depending on platform|                       
+| **Size on Disk**  | [[/images/bad.png]]Large | [[/images/regular.png]]Small | [[/images/good.png]]Very Small | [[/images/regular.png]]Small |        
+| **Memory Usage**  | [[/images/bad.png]]Large | [[/images/bad.png]]Large | [[/images/bad.png]]Large | [[/images/good.png]]Small |                                     
+| **Performance**   | [[/images/regular.png]]Normal | [[/images/regular.png]]Normal | [[/images/regular.png]]Normal | [[/images/good.png]]Fast |
+| **Quality Loss**  | [[/images/good.png]]None | [[/images/good.png]]None | [[/images/regular.png]]Slight | [[/images/bad.png]]Moderate |              
+| **Load Time**     | [[/images/regular.png]]Normal | [[/images/bad.png]]Slow | [[/images/bad.png]]Slow | [[/images/good.png]]Fast |                              
 
 
-### Texture Options:
+#### Texture Options:
 
 Provided are a small amount of options for fine grained import control:
 
-#### Streaming Format
+##### Streaming Format
 
 This does nothing as of yet, but a texture format for streaming different mipmap levels is planned. Big engines have support for this.
 
-#### Fix Border Alpha
+##### Fix Border Alpha
 
 This will fix texture borders to avoid the white auras created by white invisible pixels (see the rant above).
 
-#### Alpha Bit Hint
+##### Alpha Bit Hint
 
 Godot auto-detects if the texture needs alpha bit support for transparency (instead of full range), which is useful for compressed formats such as BC. This forces alpha to be 0 or 1.
 
-#### Compress Extra
+##### Compress Extra
 
 Some VRAM compressions have alternate formats that compress more at the expense of quality (PVRTC2 for example). If this is ticked, texture will be smaller but look worse.
 
-#### No MipMaps
+##### No MipMaps
 
 Force imported texture to NOT use mipmaps. This may be desirable in some cases for 2D (as explained in the rant above), though it's NEVER desirable for 3D.
 
-#### Repeat
+##### Repeat
 
 Texture will repeat when UV coordinates go beyond 1 and below 0. This is often desirable in 3D, but may generate artifacts in 2D.
 
-#### Filter
+##### Filter
 
 Enables linear filtering when a texture texel is larger than a screen pixel. This is usually turned on, unless it's required for artistic purposes (minecraft look, for example).
 
