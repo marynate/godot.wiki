@@ -1,6 +1,6 @@
 [[/images/godot_logo.png]]
 
-Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
+欢迎来到 Godot 中文Wiki. The aim of these pages is to provide centralized access to all documentation-related materials.
 
 _At the moment documentation for Godot are migrating from http://www.godotengine.org/wiki/_
 
