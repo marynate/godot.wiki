@@ -12,8 +12,8 @@
  7.  [[Animation Tutorial]]
  8.  [[Resources Tutorial]]
  9.  [File System](tutorial_fs)
- 10.  [SceneMainLoop](tutorial_scene_main_loop)
- 11.  [Singletons (Autoload)](Singletons-(AutoLoad))
+ 10. [[SceneMainLoop Tutorial]]
+ 11. [[Singletons (Autoload)]]
 
 #### Intermediate
 
