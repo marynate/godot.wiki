@@ -1,4 +1,3 @@
-
 ### What is it for?
 
 When Godot was created, it was probably after several failed and not so failed engine attempts (well, each attempt failed a little less.. and so on). One of the most difficult areas of creating game engines is managing the import process. That means, getting the assets that artists make into the game, in a way that functions optimally. 
@@ -19,11 +18,8 @@ However, as mentioned before, this is on of the most difficult areas of writing 
 
 
 *  Access to the internals of almost all data structures is provided to the scripting and C++ API, as well as saving and loading in all supported file formats.
-
 *  Some importers (like the 3D asset importer) support scripts to modify the data being imported.
-
 *  Support for creating custom import plugins is also provided, even for replacing the existing ones.
-
 *  If all else fails, Godot supports for adding custom resource loaders, to load data in alternative formats, without intermediate conversion.
 
 Both the import system and the custom tools provided will improve over time as more use cases are revealed to us.
@@ -41,16 +37,16 @@ Now that it is clear that this location must be outside the project folder, the 
 The usual approach to this, when using a VCS such as Subversion, Perforce or GIT, is to create the project in a subfolder, so both it and the source assets can be commited to a same repository. For example:
 
 	
+```	
+Repository Layout: 
 	
-	Repository Layout: 
-	
-	source_assets/sfx/explosion.wav
-	source_assets/sfx/crash.wav
-	source_assets/fonts/myfont.ttf
-	source_assets/translation/strings.csv
-	source_assets/art/niceart.psd
-	game/engine.cfg
-	
+source_assets/sfx/explosion.wav
+source_assets/sfx/crash.wav
+source_assets/fonts/myfont.ttf
+source_assets/translation/strings.csv
+source_assets/art/niceart.psd
+game/engine.cfg
+```	
 
 
 In the above example, artists, musican, translators, etc. can work in the source_assets/ folder, then import the assets to the game/ folder. When the repository is updated, anyone can re-import the assets if they changed.
@@ -59,11 +55,11 @@ In the above example, artists, musican, translators, etc. can work in the source
 
 Godot provides for importing several types of assets, all of them can be accessed from the import dialog:
 
-{{ :import.png?nolink |}}
+[[/images/mport.png]]
 
 Each of the dialog shares a similar function, a source file (or several of them) must be provided, as well as a target destination inside the project folders. Once imported, Godot saves this information as metadata in the imported asset itself.
 
-{{ ::importdialogs.png?nolink |}}
+[[/images/importdialogs.png]]
 
 More information about each specific type of asset can be found in specific sections, such as [Importing Textures](import_textures).
 
@@ -71,22 +67,22 @@ More information about each specific type of asset can be found in specific sect
 
 Godot tracks changes in the source assets constantly. If at least one asset has been found to be modified (md5 is different than when it was imported), a small red indicator will appear in the top right corner of the screen.
 
-{{ ::changes.png?nolink |}}
+[[/images/changes.png]]
 
 From that moment onward, the user can choose to re-import at any given time by clicking on the red-icon. When this action is done, a dialog will pop-up showing which resources can be re-imported (all selected by default).
 Accepting that dialog will immediately re-import the resources and will update any of them currently in use in the editor (like a texture, model or audio file).
 
-{{ ::changed.png?nolink |}}
+[[/images/changed.png]]
 
 ####  Manually Re-Import
 
 The re-import process is automatic, but it may be desired at some point to change the settings of an already imported file, so it can be re-imported differently. For this, the Import Settings window is provided.
 
-{{ ::isettings.png?nolink |}}
+[[/images/isettings.png]]
 
 This screen allows the user to re-open the corresponding import-window to re-import that asset again, with the ability to change any of the settings.
 
-{{ ::reimported.png?nolink |}}
+[[/images/reimported.png]]
 
  --- //[Juan Linietsky](reduzio@gmail.com) 2013/11/10 18:11//
 
