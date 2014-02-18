@@ -1,4 +1,3 @@
-## Exporting for PC
 
 The simplest way to distribute a game for PC is to copy the executables (godot.exe on windows, godot on the rest), zip the folder and send it to someone else. However, this is often not desired.
 
