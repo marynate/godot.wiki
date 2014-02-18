@@ -3,7 +3,7 @@
 *  [Windows](Compiling for Windows) Compiling under Windows.
 *  [Linux](Compiling for Linux) Compiling under Linux (or other Unix variants).
 *  [OSX](Compiling for OSX) Compiling under Apple OSX.
-*  [Android](compiling_android) Compiling for Android.
+*  [Android](Compiling for Android) Compiling for Android.
 *  [[iOS]] Compiling for iOS.
 *  [[QNX]] Compiling for BlackBerry QNX.
 *  [[NaCl]] Compiling for Google Native Client.
