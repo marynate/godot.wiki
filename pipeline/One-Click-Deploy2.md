@@ -1,4 +1,3 @@
-## One Click Deploy
 
 ### Sounds Good, What is it?
 
