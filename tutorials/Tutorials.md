@@ -17,14 +17,14 @@
 
 #### Intermediate
 
- * [GUI Control Repositioning](tutorial_gui_repositioning)
- * [_GUI Skinning_](tutorial_gui_skinning)
- * [ _Physics Engine (2D)_](tutorial_physics_2d)
- * [_Cut-Out Animation_](tutorial_cutout)
- * [ _Creating a 3D game_](tutorial_3d) 
- * [_Using the AnimationTreePlayer_](tutorial_animation_tree)
- * [_Supporting Multiple Languages_](tutorial_localization)
- * [_Creating Resizable GUIs Efficiently_](tutorial_resizable_gui)
+ * [[GUI Control Repositioning]]
+ * [_GUI Skinning_]
+ * [ _Physics Engine (2D)_]
+ * [_Cut-Out Animation_]
+ * [ _Creating a 3D game_]
+ * [_Using the AnimationTreePlayer_]
+ * [_Supporting Multiple Languages_]
+ * [_Creating Resizable GUIs Efficiently_]
 
 #### Advanced
 
