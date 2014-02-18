@@ -1,4 +1,3 @@
-## Exporting Projects
 
 ### Why Exporting?
 
