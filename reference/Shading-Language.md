@@ -20,6 +20,8 @@ The language is statically type and only supports a few operations. Arrays, clas
  | DataType   | Description                                                |
  |:--------|-----------|
  | void       | Void                                                       |
+
+
  | bool       | boolean (true or false)                                    |
  | float      | floating point                                             | 
  | vec2       | 2-component vector, float subindices (x,y or r,g )         | 
