@@ -11,7 +11,7 @@
 
  * [Export](Exporting Projects) - Exporting Projects.
  * [[One Click Deploy]] - One Click Deploy.
- * [PC](export_pc) - Exporting for PC (Mac, Windows, Linux).
+ * [PC](Exporting for PC) - Exporting for PC (Mac, Windows, Linux).
  * [Android](export_android) - Exporting for Android.
  * [BlackBerry 10](export_bb10) - Exporting for BlackBerry 10.
  * [iOS]](export_ios) - Exporting for iOS.
