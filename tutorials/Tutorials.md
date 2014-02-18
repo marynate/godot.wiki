@@ -43,3 +43,7 @@
 
 <a name="community" />
 ### Community Tutorials
+
+#### Video Tutorials
+
+* [Godot Vídeotutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
