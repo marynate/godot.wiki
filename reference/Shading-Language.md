@@ -1,4 +1,3 @@
-# Shading Language
 
 ### Introduction
 
@@ -6,9 +5,7 @@ Godot uses a simplified shader language (almost a subset of GLSL). Shaders can b
 
 
 *  Materials
-
 *  Post-Process
-
 *  2D
 
 and are divided in *Vertex* and *Fragment* sections.
@@ -39,34 +36,35 @@ The language is statically type and only supports a few operations. Arrays, clas
 The syntax is similar to C, with statements ending in ; , and comments as %%// and /* */%%.
 Example:
 
-	:::C
-	float a = 3;
-	vec3 b;
-	b.x = a;
+```C
+float a = 3;
+vec3 b;
+b.x = a;
+```
 
 
 #### Swizzling
 
 It is possible to use swizzling to reasigning subindices or groups of subindices, in order:
 
-	:::C
-	vec3 a = vec3(1,2,3);
-	vec3 b = a.zyx; // b will contain vec3(3,2,1)
-	vec2 c = a.xy; // c will contain vec2(1,2)
-	vec4 d = a.xyzz; // d will contain vec4(1,2,3,3)
-
+```C
+vec3 a = vec3(1,2,3);
+vec3 b = a.zyx; // b will contain vec3(3,2,1)
+vec2 c = a.xy; // c will contain vec2(1,2)
+vec4 d = a.xyzz; // d will contain vec4(1,2,3,3)
+```
 
 #### Constructors
 
 Constructors take the regular amount of elements, but can also accept less if the element has more subindices, for example:
 
-	:::C
-	vec3 a = vec3( 1, vec2(2,3) );
-	vec3 b = vec3( a );
-	vec3 c = vec3( vec2(2,3), 1 );
-	vec4 d = vec4( a, 5 );
-	mat3 m = mat3( a,b,c );
-
+```C
+vec3 a = vec3( 1, vec2(2,3) );
+vec3 b = vec3( a );
+vec3 c = vec3( vec2(2,3), 1 );
+vec4 d = vec4( a, 5 );
+mat3 m = mat3( a,b,c );
+```
 
 
 
@@ -74,36 +72,37 @@ Constructors take the regular amount of elements, but can also accept less if th
 
 For now, only the "if" conditional is supported. Example:
 
-	:::C
-	if (a < b) {
-	   c = b;
-	}
-
+```C
+if (a < b) {
+   c = b;
+}
+```
 
 ### Uniforms
 
 A variable can be declared as uniform. In this case, it's value will come from outside the shader (it will be the responsibility of the material or whatever using the shader to provide it).
 
-	:::C
-	uniform vec3 direction;
-	uniform color tint;
+```C
+uniform vec3 direction;
+uniform color tint;
 	
-	vec3 result = tint.rgb * direction;
-
+vec3 result = tint.rgb * direction;
+```
 
 
 ### Functions
 
 Simple support for functions is provided. Functions can't access uniforms or other shader variables.
 
-	:::C
+```C
 	
-	vec3 addtwo( vec3 a, vec3 b) {
+vec3 addtwo( vec3 a, vec3 b) {
 	
-	    return a+b;
-	}
+    return a+b;
+}
 	
-	vec3 c = addtwo(vec3(1,1,1)+vec3(2,2,2));
+vec3 c = addtwo(vec3(1,1,1)+vec3(2,2,2));
+```
 	
 
 
