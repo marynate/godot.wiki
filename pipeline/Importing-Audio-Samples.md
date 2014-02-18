@@ -1,4 +1,3 @@
-## Importing Audio Samples
 
 #### Why Importing?
 
@@ -23,22 +22,22 @@ First of all, it is important to know that Godot has an internal reverb generato
 
 Another common problem is that, while it's useful for working inside a DAW, high dynamic range (24 bits) and high sampling rate (96khz) is completely unnecessary for use in a game, as there is no [audible difference](http://www.youtube.com/watch?v=cIQ9IXSUzuM). If positional sound is going to be used (for 2D and 3D), the panning and stereo reverb will be provided by the engine, so there is little need for stereo sound. How does this affect the resource usage? Look at the following comparison:
 
- | Format                  | 1 Second of Audio | Frame Size | 
- | ------                  | ----------------- | ---------- | 
- | 24 bits, 96 khz, Stereo | 576kb             | 6          | 
- | 16 bits, 44 khz, Mono   | 88kb              | 2          | 
+| Format                  | 1 Second of Audio | Frame Size | 
+|:------                  |:----------------- |:---------- | 
+| 24 bits, 96 khz, Stereo | 576kb             | 6          | 
+| 16 bits, 44 khz, Mono   | 88kb              | 2          | 
 
 As seen, for being no audible difference, the 16 bits, 44khz takes *6 times less memory* than the 24 bits, 96khz, Stereo version.
 
 #### Trimming
 
 One last issue that happens often is that the waveform files received have silences at the beginning and at the end. These are inserted by DAWs when saving to a waveform, increase their size unnecessarily and add latency to the moment they are played back. Trimming them solves this, but it takes effort for the sfx artist, as they have to do it in a separate application. In the worst case, they may not even know the silences are being added.
-{{ ::trim.png?nolink |}}
+[[/images/trim.png]]
 #### Importing Audio Samples
 
 Godot has a simple screen for importing audio samples to the engine. SFX artists only have to save the .wav files to a folder outside the project, and the import dialog will fix the files for inclusion, as well as doing it automatically every time they are modified and re-imported.
 
-{{ ::importaudio.png?nolink |}}
+[[importaudio.png]]
 
 In this screen, the quality of the audio can be limited to what is needed, and trimming is done automatically. As a plus, several samples can be loaded and batch-converted, just like textures.
 
