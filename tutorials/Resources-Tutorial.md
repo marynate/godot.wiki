@@ -1,13 +1,12 @@
-# Resources
 
 ### Nodes AND Resources
 
-So far, [Node](class_list/node) have been the most important datatype in Godot, as most of the behaviors and features of the engine are implemented through them. There is, though, another datatype that is equally as important. That is [Resource](class_list/resource)..
+So far, [[Node]] have been the most important datatype in Godot, as most of the behaviors and features of the engine are implemented through them. There is, though, another datatype that is equally as important. That is [[Resource]]..
 
 Where *Nodes* focus on behaviors, such as drawing a sprite, drawing a 3D model, physics, GUI controls, etc, 
 *Resources* are mere *data containers*. This means that they don't do any action nor process any information. Resources just contain data.
 
-Examples of resources are [Texture](class_list/texture), [Script](class_list/script), [Mesh](class_list/mesh), [Animation](class_list/animation), [Sample](class_list/sample), [AudioStream](class_list/audiostream), [Font](class_list/font), [Translation](class_list/translation), etc.
+Examples of resources are [[Texture]], [[Script]], [[Mesh]], [[Animation]], [[Sample]], [[AudioStream]], [[Font]], [[Translation]], etc.
 
 When Godot saves o loads (from disk) a scene (.scn or .xml), an image (png, jpg), a scrit (.gd) or pretty much anything, that file is considered a resource.
 
@@ -37,22 +36,23 @@ For example, if the path %%"res://robi.png"%% is erased from the "path" property
 
 Loading resources from code is easy, there are two ways to do it. The first is to use load(), like this:
 
-	:::python
+```python
 	
-	func _ready():
+func _ready():
 	
-	        var res = load("res://robi.png") # resource is loaded when line is executed
-	        get_node("sprite").set_texture(res)
-
+        var res = load("res://robi.png") # resource is loaded when line is executed
+        get_node("sprite").set_texture(res)
+```
 
 The second way is more optimal, but only works with a string constant parameter, because it loads the resource at compile-time.
 
-	:::python
+```python
 	
-	func _ready():
+func _ready():
 	
-	        var res = preload("res://robi.png") # resource is loaded at compile time
-	        get_node("sprite").set_texture(res)
+        var res = preload("res://robi.png") # resource is loaded at compile time
+        get_node("sprite").set_texture(res)
+```
 
 
 ### Loading Scenes
@@ -61,12 +61,12 @@ Scenes are also resources, but there is a catch. Scenes saved to disk are resour
 
 To obtain an instance of the scene, the method  [instance](class_list/packedscene#instance)() must be used. 
 
-	:::python
-	func _on_shoot():
+```python
+func _on_shoot():
 	
-	        var bullet = preload("res://bullet.scn").instance()
-	        add_child(bullet)                  
-
+        var bullet = preload("res://bullet.scn").instance()
+        add_child(bullet)                  
+```
 
 This method creates the nodes in hierarchy, configures them (sets all the properties) and returns the root node of the scene, which can be added to any other node.
 The approach has several advantages. As the [instance](class_list/packedscene#instance)() function is pretty fast, adding extra content to the scene can be done efficiently. New enemies, bullets, effects, etc can be added or removed quickly, without having to load them again from disk each time. It is important to remember that, as always, images, meshes, etc are all shared between the scene instances.
