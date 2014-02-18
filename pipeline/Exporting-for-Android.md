@@ -1,4 +1,3 @@
-
 Exporting for android has much less requirements than compiling Godot for it. As follows are the steps to setup the SDK and the engine.
 
 #### Download the Android SDK
@@ -27,19 +26,17 @@ ADB is the command line tool used to communicate with Android devices. It's inst
 
 Enter the Editor Settings screen. This screens contains the editor settings for the user account in the computer (It's independent from the project).
 
-{{ ::editorsettings.png?nolink |}}
+[[/images/editorsettings.png]]
 
 Scroll down to the section where the Android settings are located:
 
-{{ ::androidsdk.png?nolink |}}
+[/images/androidsdk.png]]
 
 In that screen, the path to 3 files needs to be set:
 
 
 *  The adb executable (adb.exe on Windows)
-
 *  The jarsigner executable (from JDK6)
-
 *  The debug keystore
 
 Once that is configured, everything is ready to export to Android!
