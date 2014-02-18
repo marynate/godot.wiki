@@ -55,7 +55,7 @@ In the above example, artists, musican, translators, etc. can work in the source
 
 Godot provides for importing several types of assets, all of them can be accessed from the import dialog:
 
-[[/images/mport.png]]
+[[/images/import.png]]
 
 Each of the dialog shares a similar function, a source file (or several of them) must be provided, as well as a target destination inside the project folders. Once imported, Godot saves this information as metadata in the imported asset itself.
 
