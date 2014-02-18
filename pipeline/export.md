@@ -57,9 +57,7 @@ When exporting, Godot makes a list of all the files to export and then creates t
 
 
 *  Export every single file in the project
-
 *  Export only resources (+custom filter), this is default.
-
 *  Export only selected resources (+custom filter)
 
 [[/images/expres.png]]
