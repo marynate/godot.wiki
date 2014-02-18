@@ -5,7 +5,7 @@
 
 #### Languages
 
- * [GDScript](gdscript) - Built-in, simple, flexible and efficient scripting language.
- * [Squirrel](squirrel) - Optional, more complex scripting language. **[DEPRECATED]**
- * [Shader](shader) - Built-in, portable, shader language.
- * [Locales](locales) - List of supported locale strings.
+ * [[GDScript]] - Built-in, simple, flexible and efficient scripting language.
+ * [[Squirrel]] - Optional, more complex scripting language. **[DEPRECATED]**
+ * [Shader](Shading Language) - Built-in, portable, shader language.
+ * [[Locales]] - List of supported locale strings.
