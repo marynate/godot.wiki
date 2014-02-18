@@ -18,19 +18,18 @@ The language is statically type and only supports a few operations. Arrays, clas
 #### Data Types
 
 | DataType   | Description                                                |
-|:--------|:-----------|
+|:-----------|:-----------------------------------------------------------|
 | void       | Void                                                       |
+| bool       | boolean (true or false)                                    |
+| float      | floating point                                             | 
+| vec2       | 2-component vector, float subindices (x,y or r,g )         | 
+| vec3       | 3-component vector, float subindices (x,y,z or r,g,b )     | 
+| vec4,color | 4-component vector, float subindices (x,y,z,w or r,g,b,a ) | 
+| mat3       | 3x3 matrix, vec3 subindices (x,y,z)                        | 
+| mat4       | 4x4 matrix, vec4 subindices (x,y,z,w)                      | 
+| texture    | texture sampler, can only be used as uniform               | 
+| cubemap    | cubemap sampler, can only be used as uniform               | 
 
-
- | bool       | boolean (true or false)                                    |
- | float      | floating point                                             | 
- | vec2       | 2-component vector, float subindices (x,y or r,g )         | 
- | vec3       | 3-component vector, float subindices (x,y,z or r,g,b )     | 
- | vec4,color | 4-component vector, float subindices (x,y,z,w or r,g,b,a ) | 
- | mat3       | 3x3 matrix, vec3 subindices (x,y,z)                        | 
- | mat4       | 4x4 matrix, vec4 subindices (x,y,z,w)                      | 
- | texture    | texture sampler, can only be used as uniform               | 
- | cubemap    | cubemap sampler, can only be used as uniform               | 
 
 #### Syntax
 
@@ -111,41 +110,41 @@ vec3 c = addtwo(vec3(1,1,1)+vec3(2,2,2));
 
 Several Built-in functions are provided for convenience, listed as follows:
 
- | Function                                                        | Description                               | 
- | --------                                                        | -----------                               | 
- | float **sin**( float )                                          | Sine                                      | 
- | float **cos**( float )                                          | Cosine                                    | 
- | float **tan**( float )                                          | Tangent                                   | 
- | float **asin**( float )                                         | arc-Sine                                  | 
- | float **acos**( float )                                         | arc-Cosine                                | 
- | float **atan**( float )                                         | arc-Tangent                               | 
- | vec_type **pow**( vec_type, float )                             | Power                                     | 
- | vec_type **pow**( vec_type, vec_type )                          | Power (Vec. Exponent)                     | 
- | vec_type **exp**( vec_type )                                    | Base-e Exponential                        | 
- | vec_type **log**( vec_type )                                    | Natural Logarithm                         | 
- | vec_type **sqrt**( vec_type )                                   | Square Root                               | 
- | vec_type **abs**( vec_type )                                    | Absolute                                  | 
- | vec_type **sign**( vec_type )                                   | Sign                                      | 
- | vec_type **floor**( vec_type )                                  | Floor                                     | 
- | vec_type **trunc**( vec_type )                                  | Trunc                                     | 
- | vec_type **ceil**( vec_type )                                   | Ceiling                                   | 
- | vec_type **fract**( vec_type )                                  | Fractional                                | 
- | vec_type **mod**( vec_type,vec_type )                           | Remainder                                 | 
- | vec_type **min**( vec_type,vec_type )                           | Minimum                                   | 
- | vec_type **min**( vec_type,vec_type )                           | Maximum                                   | 
- | vec_type **clamp**( vec_type value,vec_type min, vec_type max ) | Clamp to Min-Max                          | 
- | vec_type **mix**( vec_type a,vec_type b, float c )              | Linear Interpolate                        | 
- | vec_type **mix**( vec_type a,vec_type b, vec_type c )           | Linear Interpolate (Vector Coef.)         | 
- | vec_type **step**( vec_type a,vec_type b)                       | %% a[i] < b[i] ? 0.0 : 1.0%%              | 
- | float **length**( vec_type )                                    | Vector Length                             | 
- | float **distance**( vec_type, vec_type )                        | Distance between vector.                  | 
- | float **dot**( vec_type, vec_type )                             | Dot Product                               | 
- | vec3 **dot**( vec3, vec3 )                                      | Cross Product                             | 
- | vec_type **normalize**( vec_type )                              | Normalize to unit length                  | 
- | vec3 **reflect**( vec3, vec3 )                                  | Reflect                                   | 
- | color **tex**( texture, vec2 )                                  | Read from a texture in noormalized coords | 
- | color **texcube**( texture, vec3 )                              | Read from a cubemap                       | 
- | color **texscreen**( texture, vec1 )                            | Read from screen (generates a copy)       | 
+| Function                                                        | Description                               | 
+| --------                                                        | -----------                               | 
+| float **sin**( float )                                          | Sine                                      | 
+| float **cos**( float )                                          | Cosine                                    | 
+| float **tan**( float )                                          | Tangent                                   | 
+| float **asin**( float )                                         | arc-Sine                                  | 
+| float **acos**( float )                                         | arc-Cosine                                | 
+| float **atan**( float )                                         | arc-Tangent                               | 
+| vec_type **pow**( vec_type, float )                             | Power                                     | 
+| vec_type **pow**( vec_type, vec_type )                          | Power (Vec. Exponent)                     | 
+| vec_type **exp**( vec_type )                                    | Base-e Exponential                        | 
+| vec_type **log**( vec_type )                                    | Natural Logarithm                         | 
+| vec_type **sqrt**( vec_type )                                   | Square Root                               | 
+| vec_type **abs**( vec_type )                                    | Absolute                                  | 
+| vec_type **sign**( vec_type )                                   | Sign                                      | 
+| vec_type **floor**( vec_type )                                  | Floor                                     | 
+| vec_type **trunc**( vec_type )                                  | Trunc                                     | 
+| vec_type **ceil**( vec_type )                                   | Ceiling                                   | 
+| vec_type **fract**( vec_type )                                  | Fractional                                | 
+| vec_type **mod**( vec_type,vec_type )                           | Remainder                                 | 
+| vec_type **min**( vec_type,vec_type )                           | Minimum                                   | 
+| vec_type **min**( vec_type,vec_type )                           | Maximum                                   | 
+| vec_type **clamp**( vec_type value,vec_type min, vec_type max ) | Clamp to Min-Max                          | 
+| vec_type **mix**( vec_type a,vec_type b, float c )              | Linear Interpolate                        | 
+| vec_type **mix**( vec_type a,vec_type b, vec_type c )           | Linear Interpolate (Vector Coef.)         | 
+| vec_type **step**( vec_type a,vec_type b)                       | %% a[i] < b[i] ? 0.0 : 1.0%%              | 
+| float **length**( vec_type )                                    | Vector Length                             | 
+| float **distance**( vec_type, vec_type )                        | Distance between vector.                  | 
+| float **dot**( vec_type, vec_type )                             | Dot Product                               | 
+| vec3 **dot**( vec3, vec3 )                                      | Cross Product                             | 
+| vec_type **normalize**( vec_type )                              | Normalize to unit length                  | 
+| vec3 **reflect**( vec3, vec3 )                                  | Reflect                                   | 
+| color **tex**( texture, vec2 )                                  | Read from a texture in noormalized coords | 
+| color **texcube**( texture, vec3 )                              | Read from a cubemap                       | 
+| color **texscreen**( texture, vec1 )                            | Read from screen (generates a copy)       | 
 
 
 ### Built-In Variables
@@ -229,4 +228,3 @@ Material that glows from red to white:
 *  In general, every built-in variable not used results in less shader code generated, so writing a single giant shader with a lot of code and optional scenarios is often not a good idea.
 
  --- //[Juan Linietsky](reduzio@gmail.com) 2013/11/10 18:10//
-
