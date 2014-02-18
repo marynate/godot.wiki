@@ -11,7 +11,7 @@ _At the moment documentation for Godot are migrating from http://www.godotengine
 
 
 ***
-Switch Languages: [中文](Godot中文Wiki)
+<!-- Switch Languages: [中文](Godot中文Wiki)-->
 ***
 
 _Icons on this page: [Freecns](http://freecns.yanlu.de/) by [Yannick Lung](www.yanlu.de)._
