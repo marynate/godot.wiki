@@ -9,7 +9,7 @@ _List official provided demos_
 <a name="community" />
 ### Community Games and Demos
 
-* [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) by [calumk](http://calumk.com), [_Download_](http://calumk.com/custom/PoppyBalloon/Flappy.zip) (Credits: _Font by [Kenney](http://kenney.nl)_)
+* [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) by [calumk](http://calumk.com), [_Download_](http://calumk.com/PoppyBalloon/) (Credits: _Font by [Kenney](http://kenney.nl)_)
 
 * [Robo Jump](http://www.godotengine.org/forum/viewtopic.php?f=8&t=105) by ret [_Download_](https://dl.dropboxusercontent.com/u/80689824/RoboJump_2014_02_16.zip)
 
