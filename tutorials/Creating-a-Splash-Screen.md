@@ -4,7 +4,7 @@ This will be a simple tutorial to cement the basic idea of how the GUI subsystem
 
 Following is a file with the assets that will be used:
 
-[[/files/robisplash_assets.zip]]
+[robisplash_assets.zip](/files/robisplash_assets.zip)
 
 
 ### Setting Up
@@ -27,4 +27,3 @@ Finally, the node "copyright" is a [[Label]]. Labels can be set a custom font by
 [[/images/label.png]]
 
 As a side note, the font was imported from a TTF, there is a [specific tutorial](Importing Fonts) for importing fonts.
-
