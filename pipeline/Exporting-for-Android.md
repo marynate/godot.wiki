@@ -30,7 +30,7 @@ Enter the Editor Settings screen. This screens contains the editor settings for 
 
 Scroll down to the section where the Android settings are located:
 
-[/images/androidsdk.png]]
+[[/images/androidsdk.png]]
 
 In that screen, the path to 3 files needs to be set:
 
