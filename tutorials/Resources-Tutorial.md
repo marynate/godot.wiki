@@ -56,9 +56,9 @@ func _ready():
 
 ### Loading Scenes
 
-Scenes are also resources, but there is a catch. Scenes saved to disk are resources of type [PackedScene](class_list/packedscene), this means that the scene is packed inside a resource.
+Scenes are also resources, but there is a catch. Scenes saved to disk are resources of type [[PackedScene]], this means that the scene is packed inside a resource.
 
-To obtain an instance of the scene, the method  [instance](class_list/packedscene#instance)() must be used. 
+To obtain an instance of the scene, the method  [[instance]]() must be used. 
 
 ```python
 func _on_shoot():
@@ -68,11 +68,11 @@ func _on_shoot():
 ```
 
 This method creates the nodes in hierarchy, configures them (sets all the properties) and returns the root node of the scene, which can be added to any other node.
-The approach has several advantages. As the [instance](class_list/packedscene#instance)() function is pretty fast, adding extra content to the scene can be done efficiently. New enemies, bullets, effects, etc can be added or removed quickly, without having to load them again from disk each time. It is important to remember that, as always, images, meshes, etc are all shared between the scene instances.
+The approach has several advantages. As the [[instance]]() function is pretty fast, adding extra content to the scene can be done efficiently. New enemies, bullets, effects, etc can be added or removed quickly, without having to load them again from disk each time. It is important to remember that, as always, images, meshes, etc are all shared between the scene instances.
 
 ### Freeing Resources
 
-Resource extends from [Reference](class_list/reference). As such, when a resource is no longer in use, it will automatically free itelf. Since, in most cases, Resources are contained in Nodes, scripts or other resources, when a node is removed or freed, all the children resources are freed too.
+Resource extends from [[Reference]]. As such, when a resource is no longer in use, it will automatically free itelf. Since, in most cases, Resources are contained in Nodes, scripts or other resources, when a node is removed or freed, all the children resources are freed too.
 
 ### Scripting
 
