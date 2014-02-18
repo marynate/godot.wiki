@@ -18,7 +18,7 @@ The language is statically type and only supports a few operations. Arrays, clas
 #### Data Types
 
  | DataType   | Description                                                |
- | --------   | -----------                                                |
+ |:--------|-----------|
  | void       | Void                                                       |
  | bool       | boolean (true or false)                                    |
  | float      | floating point                                             | 
