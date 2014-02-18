@@ -9,7 +9,7 @@
  4.  [[Simple 2D Game (Pong!)]]
  5.  [[GUI Introduction]]
  6.  [[Creating a Splash Screen]]
- 7.  [Animation](tutorial_animation)
+ 7.  [[Animation Tutorial]]
  8.  [Resources](tutorial_resources)
  9.  [File System](tutorial_fs)
  10.  [SceneMainLoop](tutorial_scene_main_loop)
