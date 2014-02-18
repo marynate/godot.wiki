@@ -3,7 +3,7 @@
 This is the list of supported locales and variants in the engine. It's based on the Unix standard locale strings:
 
 | Locale   | Language and Variant             | 
-| ------   | --------------------             | 
+|:------   |:--------------------             | 
 | ar       | Arabic                           | 
 | ar_AE    | Arabic (United Arab Emirates)    | 
 | ar_BH    | Arabic (Bahrain)                 | 
