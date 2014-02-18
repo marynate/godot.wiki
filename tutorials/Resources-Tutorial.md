@@ -1,4 +1,3 @@
-
 ### Nodes AND Resources
 
 So far, [[Node]] have been the most important datatype in Godot, as most of the behaviors and features of the engine are implemented through them. There is, though, another datatype that is equally as important. That is [[Resource]]..
@@ -19,7 +18,7 @@ Typically, every object in Godot (Node, Resource, or anything else) can export p
 ### External vs Built-In
 
 The resource properties can reference resources in two ways, *external* (on disk) or *built-in*. 
-To be more specific, here's a [Texture](class_list/texture) in a [Sprite](class_list/sprite) node:
+To be more specific, here's a [[Texture]] in a [[Sprite]] node:
 
 [[/images/spriteprop.png]]
 
