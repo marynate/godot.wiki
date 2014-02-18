@@ -1,7 +1,7 @@
 ### Compiling & Running
 
 *  [Windows](Compiling for Windows) Compiling under Windows.
-*  [Linux](compiling_linux) Compiling under Linux (or other Unix variants).
+*  [Linux](Compiling for Linux) Compiling under Linux (or other Unix variants).
 *  [OSX](compiling_osx) Compiling under Apple OSX.
 *  [Android](compiling_android) Compiling for Android.
 *  [[iOS]] Compiling for iOS.
