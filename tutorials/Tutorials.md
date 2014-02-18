@@ -7,8 +7,8 @@
  2.  [Scripting](Scripting)
  3.  [[Scripting (Continued)]]
  4.  [[Simple 2D Game (Pong!)]]
- 5.  [GUI Introduction](tutorial_gui)
- 6.  [Creating a Splash Screen](tutorial_splash)
+ 5.  [[GUI Introduction]]
+ 6.  [[Creating a Splash Screen]]
  7.  [Animation](tutorial_animation)
  8.  [Resources](tutorial_resources)
  9.  [File System](tutorial_fs)
