@@ -102,4 +102,4 @@ The rest of the controls (and there are dozens of them!) are meant for another s
 
 *  Creating Godot Editor Plugins, to extend the engine functionality.
 
-Re-positioning controls for these kind of interfaces is more commonly done with containers (see the [Size and Anchors](tutorial_gui_repositioning) tutorial for more info).
+Re-positioning controls for these kind of interfaces is more commonly done with containers (see the [Size and Anchors](GUI Control Repositioning) tutorial for more info).
