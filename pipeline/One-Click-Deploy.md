@@ -1,4 +1,3 @@
-
 ### Sounds Good, What is it?
 
 This feature will pop up automatically once a platform is properly configured and a supported device is connected to the computer. 
