@@ -1,4 +1,3 @@
-
 ### Introduction
 
 Godot uses a simplified shader language (almost a subset of GLSL). Shaders can be used for:
@@ -18,10 +17,10 @@ The language is statically type and only supports a few operations. Arrays, clas
 
 #### Data Types
 
- | DataType   | Description                                                | 
- | --------   | -----------                                                | 
- | void       | Void                                                       | 
- | bool       | boolean (true or false)                                    | 
+ | DataType   | Description                                                |
+ | --------   | -----------                                                |
+ | void       | Void                                                       |
+ | bool       | boolean (true or false)                                    |
  | float      | floating point                                             | 
  | vec2       | 2-component vector, float subindices (x,y or r,g )         | 
  | vec3       | 3-component vector, float subindices (x,y,z or r,g,b )     | 
