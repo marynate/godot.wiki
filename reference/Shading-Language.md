@@ -154,7 +154,7 @@ Depending on the shader type, several built-in variables are available, listed a
 #####  Material - Vertex Shader
 
 | Variable                         | Description                             | 
-| --------                         | -----------                             | 
+|:--------                         |:-----------                             | 
 | vec3 **VERTEX**                  | Pre-Transformed Vertex                  | 
 | vec3 **NORMAL**                  | Pre-Transformed Normal                  | 
 | vec3 **TANGENT**                 | Pre-Transformed Tangent                 | 
@@ -174,7 +174,7 @@ Depending on the shader type, several built-in variables are available, listed a
 #####  Material - Fragment Shader
 
 | Variable                         | Description                                  | 
-| --------                         | -----------                                  | 
+|:--------                         |:-----------                                  | 
 | const vec3 **VERTEX**            | View-Space vertex                            | 
 | const vec4 **POSITION**          | View-Space Position                          | 
 | const vec3 **NORMAL**            | View-Space Normal                            | 
