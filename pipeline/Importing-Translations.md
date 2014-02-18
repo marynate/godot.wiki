@@ -26,8 +26,8 @@ The "lang" tags must represent a language, it must be one of the [valid locales]
 |  | en | es | ja |
 |--| -- | -- | -- |
 | **GREET** | Hello, friend! | Hola, Amigo!|こんにちは|
-| **ASK** | How are you?| Cómo esta?|元気ですか|      
-| **BYE** | Good Bye| Adiós|さようなら|               
+| **ASK** | How are you?| Cómo esta?|元気ですか|
+| **BYE** | Good Bye| Adiós|さようなら|     
 
 #### Import Dialog
 
