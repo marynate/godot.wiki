@@ -1,5 +1,3 @@
-## Importing Translations
-
 #### Games and Internationalization
 
 The world is full of different markets and cultures and, to maximize profits(tm), nowadays games are released in several languages. To solve this, internationalized text must be supported in any modern game engine.
@@ -16,20 +14,20 @@ Translators also, most of the time prefer to work with spreadsheets (either as a
 
 To complete the picture and allow efficient support for translations, Godot has a special importer that can read .csv files. Both Microsoft Excel and Google Spreadsheet can export to this format, so the only requirement is that the files have a special format. The csv files must be saved in utf-8 encoding and the format is as follows:
 
- |                                           | %%`<lang1>`%% | %%`<lang2>`%% | %%`<langN>`%% | 
- |                                           | ----------- | ----------- | ----------- | 
- | KEY1 | %%string%%| %%string%%|%%string%%|
- | KEY2 | %%string%%| %%string%%|%%string%%|
- | KEYN | %%string%%| %%string%%|%%string%%|
+|   | <lang1> | <lang2> | <langN> | 
+|-- | ------- | ------- | ------- | 
+| **KEY1** | string| string|string|
+| **KEY2** | string| string|string|
+| **KEYN** | string| string|string|
 
 The "lang" tags must represent a language, it must be one of the [valid locales](locales) supported by the engine. The "KEY" tags must be unique and represent a string universally (they are usually in uppercase, to differentiate from other strings). Here's an example:
 
 
- |                                                   | en | es | ja | 
- |                                                   | -- | -- | -- | 
- | GREET | Hello, friend! | Hola, Amigo!|§≥§Û§À§¡§œ|
- | ASK | How are you?| C®Æmo esta?|‘™ö›§«§π§´|      
- | BYE | Good Bye| Adi®Æs|§µ§Ë§¶§ §È|               
+|  | en | es | ja | 
+|--| -- | -- | -- | 
+| **GREET** | Hello, friend! | Hola, Amigo!|„Åì„Çì„Å´„Å°„ÅØ|
+| **ASK** | How are you?| C√≥mo esta?|ÂÖÉÊ∞ó„Åß„Åô„Åã|      
+| **BYE** | Good Bye| Adi√≥s|„Åï„Çà„ÅÜ„Å™„Çâ|               
 
 #### Import Dialog
 
