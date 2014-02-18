@@ -1,8 +1,7 @@
-
 #### Import
 
- * [[Import Process] - The import process described.
- * [[Importing Textures] - Importing textures.
+ * [[Import Process]] - The import process described.
+ * [[Importing Textures]] - Importing textures.
  * [[Importing 3D]] - Importing 3D scenes.
  * [[Importing Fonts]] - Importing fonts.
  * [[Importing Audio Samples]] - Importing audio samples.
