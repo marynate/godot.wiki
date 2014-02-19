@@ -13,24 +13,27 @@
 |:----|:---:|:---:|
 |Pan  | Shift + Middle click and drag | ... |
 |Orbit| Middle click and drag | ... |
-|Zoom | Control + Middle click and drag; Or scroll-wheel | ... |
+|Zoom | Ctrl + Middle click and drag; Or scroll-wheel | ... |
 
 ###Script Editor
 
 |     | Win | Mac |
 |:----|:---:|:---:|
 | Save Script | Alt + S |
-| Save Script | Alt + S |
+| Goto Function | Shift + Ctrl + F |
+| Goto Line | Ctrl + L |
+| Toggle Breakpoint | F9 |
+| Switch Script Tab | Alt + 1~9 |
 
 ###Animation Editor
 
 |     | Win | Mac |
 |:----|:---:|:---:|
-| Duplicate selected key | Control + D |
+| Duplicate selected key | Ctrl + D |
 
 
 ###Scene List view
 
 |     | Win | Mac |
 |:----|:---:|:---:|
-| Duplicate selected node | Control + D |
+| Duplicate selected node | Ctrl + D |
