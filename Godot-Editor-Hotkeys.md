@@ -15,6 +15,18 @@
 |Orbit| Middle click and drag | ... |
 |Zoom | Ctrl + Middle click and drag; Or scroll-wheel | ... |
 
+### Scene Editing
+
+#### Edit Mode
+
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Select | Q |
+| Move | W |
+| Rotate | E |
+| Scale | R |
+
+
 ###Script Editor
 
 |     | Win | Mac |
