@@ -1,7 +1,7 @@
 ### Editor
 
-* **How to navigate in editor viewport?**
-Check Viewport Navigation of [[Godot Editor Hotkeys]]
+* **How to navigate in editor viewport?**  
+Check Scene Navigation from [[Godot Editor Hotkeys]]
 
 
 ### About Godot
