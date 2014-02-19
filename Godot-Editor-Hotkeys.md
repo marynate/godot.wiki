@@ -17,6 +17,11 @@
 
 ###Script Editor
 
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Save Script | Alt + S |
+| Save Script | Alt + S |
+
 ###Animation Editor
 
 |     | Win | Mac |
@@ -29,4 +34,3 @@
 |     | Win | Mac |
 |:----|:---:|:---:|
 | Duplicate selected node | Control + D |
-
