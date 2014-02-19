@@ -14,3 +14,12 @@
 |Pan  | Shift + Middle click and drag | ... |
 |Orbit| Middle click and drag | ... |
 |Zoom | Control + Middle click and drag; Or scroll-wheel | ... |
+
+###Script Editor
+
+###Animation Editor
+
+| Duplicate current selected key | Control + D |
+|:-------------------------------|:-------------------|
+
+###Scene List view
