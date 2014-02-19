@@ -19,7 +19,9 @@
 
 ###Animation Editor
 
+|     | Win | Mac |
+|:----|:---:|:---:|
 | Duplicate current selected key | Control + D |
-|:-------------------------------|:-------------------|
+
 
 ###Scene List view
