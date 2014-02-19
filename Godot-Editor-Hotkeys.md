@@ -36,6 +36,7 @@
 | Goto Line | Ctrl + L |
 | Toggle Breakpoint | F9 |
 | Switch Script Tab | Alt + 1~9 |
+| Complete Symbol / Intelllisense | Ctrl + Space |
 
 ###Animation Editor
 
