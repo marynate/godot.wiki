@@ -21,7 +21,12 @@
 
 |     | Win | Mac |
 |:----|:---:|:---:|
-| Duplicate current selected key | Control + D |
+| Duplicate selected key | Control + D |
 
 
 ###Scene List view
+
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Duplicate selected node | Control + D |
+
