@@ -15,6 +15,13 @@
 |Orbit| Middle click and drag | ... |
 |Zoom | Ctrl + Middle click and drag; Or scroll-wheel | ... |
 
+###### Switch View
+|     | Win | Mac |
+|:----|:---:|:---:|
+|Front View | Numpad 1|
+|Right View | Numpad 3|
+|Top View   | Numpad 7|
+
 ### Scene Editing
 
 #### Edit Mode
@@ -25,6 +32,21 @@
 | Move | W |
 | Rotate | E |
 | Scale | R |
+
+#### Snap
+
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Temporiy turn snap on while trasform/rotate/scale | S |
+
+#### Scene Playback
+
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Play Game | F5 |
+| Play Scene | F6 |
+| Stop Play | F8 |
+| Play Custom Scene | Shift + Ctrl + F5 |
 
 
 ###Script Editor
