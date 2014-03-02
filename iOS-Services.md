@@ -1,8 +1,7 @@
-#### iOS Services
 
 At the moment, there are 2 iOS APIs partially implemented, GameCenter and Storekit. Both use the same model of asynchronous calls explained below.
 
-#### Asynchronous methods
+### Asynchronous methods
 
 When requesting an asynchronous operation, the method will look like this:
 
@@ -42,7 +41,7 @@ Returns the number of pending events on the queue.
 
 Pops the first event from the queue and returns it.
 
-#### Store Kit
+### Store Kit
 
 Implemented in platform/iphone/in_app_store.mm
 
@@ -58,11 +57,11 @@ and the pending_event interface
 	Variant pop_pending_event();
 ```
 
-##### purchase
+#### purchase
 
 Purchases a product id through the Store Kit API.
 
-###### Parameters
+##### Parameters
 
 Takes a Dictionary as a parameter, with one field, "product_id", a string with your product id. Example:
 
@@ -70,7 +69,7 @@ Takes a Dictionary as a parameter, with one field, "product_id", a string with y
 	var result = InAppStore.purchase( { "product_id": "my_product" } )
 ```
 
-###### Response event
+##### Response event
 The response event will be a dictionary with the following fields:
 
   * On error:
@@ -90,17 +89,17 @@ The response event will be a dictionary with the following fields:
 }
 ```
 
-##### request_product_info
+#### request_product_info
 
 Requests the product info on a list of product IDs.
 
-###### Parameters
+##### Parameters
 Takes a Dictionary as a parameter, with one field, "product_ids", a string array with a list of product ids. Example:
 
 ```python
 	var result = InAppStore.get_product_info( { "product_ids": ["my_product1", "my_product2"] } )
 ```
-###### Response event
+##### Response event
 The response event will be a dictionary with the following fields:
 
 ```python
@@ -116,7 +115,7 @@ The response event will be a dictionary with the following fields:
 }
 ```
 
-#### Game Center
+### Game Center
 
 Implemented in platform/iphone/game_center.mm
 
@@ -127,11 +126,11 @@ The Game Center API is available through the "GameCenter" singleton. It has 2 me
 
 plus the standard pending event interface. 
 
-##### post_score
+#### post_score
 
 Posts a score to a Game Center leaderboard.
 
-###### Parameters
+##### Parameters
 
 Takes a Dictionary as a parameter, with 2 fields:
 
@@ -144,7 +143,7 @@ Example:
 var result = GameCenter.post_score( { "value": 100, "category": "my_leaderboard", } )
 ```
 
-###### Response event
+##### Response event
 The response event will be a dictionary with the following fields:
 
   * On error:
@@ -165,11 +164,11 @@ The response event will be a dictionary with the following fields:
 }
 ```
 
-##### award_achievement
+#### award_achievement
 
 Modifies the progress of a Game Center achievement.
 
-###### Parameters
+##### Parameters
 
 Takes a Dictionary as a parameter, with 2 fields:
 
@@ -182,7 +181,7 @@ Example:
 var result = award_achievement( { "name": "hard_mode_completed", "progress": 6.1 } )
 ```
 
-###### Response event
+##### Response event
 The response event will be a dictionary with the following fields:
 
   * On error:
@@ -202,7 +201,7 @@ The response event will be a dictionary with the following fields:
 }
 ```
 
-#### Multi-platform games
+### Multi-platform games
 
 When working on a multi-platform game, you won't always have the "GameCenter" singleton available (for example when running on PC or Android). Because the gdscript compiler looks up the singletons at compile time, you can't just query the singletons to see and use what you need inside a conditional block, you need to also define them as valid identifiers (local variable or class member). This is an example of how to work around this in a class:
 
