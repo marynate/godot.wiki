@@ -28,11 +28,11 @@ C:\godot> scons platform/android/libgodot_android.so
 Copy the .so to the libs Android folder (or symlink if you are in Linux or OSX)
 
 ```
-C:\godot> cp platform/android/libgodot_android.so platform/android/java/libs
+C:\godot> cp platform/android/libgodot_android.so platform/android/java/libs/armeabi/
 	
 alternatively:
 	
-user@host:~/godot$ ln -s platform/android/libgodot_android.so platform/android/java/libs
+user@host:~/godot$ ln -s platform/android/libgodot_android.so platform/android/java/libs/armeabi/
 ```
 	
 
