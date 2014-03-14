@@ -5,7 +5,7 @@
 ```python
 var orig = get_node("SomeNode")
 var copy = orig.duplicate()
-add_child(copy) // copied node has to be add to scene tree manually
+add_child(copy) # copied node has to be add to scene tree manually
 ```
 
 * **How to use JSON in GDScript**
@@ -27,6 +27,9 @@ var a =[[1,2],[3,4]]
 ```python
 var f = File.new()
 var err=f.open("user://some_data_file",File.WRITE)
-f.store_line("gold="+str(gold))
-//f.store_var(gold)
+f.store_var(5) # store a number
+f.store_var("some gold") # store a string
+f.store_var(gold) # store a variable
+f.store_line("gold="+str(gold)) # store a line
+
 ```
