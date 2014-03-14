@@ -2,7 +2,7 @@
 
 * **How to clone a node**
 
-```Python
+```python
 var orig = get_node("SomeNode")
 var copy = orig.duplicate()
 add_child(copy) // copied node has to be add to scene tree manually
@@ -10,9 +10,23 @@ add_child(copy) // copied node has to be add to scene tree manually
 
 * **How to use JSON in GDScript**
 
-```Python
+```python
 var d={}
 var err = d.parse_json(json_string)
 if (err!=OK):
     print("error parsing json")
+```
+
+* **How to use multi-dimension array**
+```python
+var a =[[1,2],[3,4]]
+```
+
+
+* **How to save data to file system**
+```python
+var f = File.new()
+var err=f.open("user://some_data_file",File.WRITE)
+f.store_line("gold="+str(gold))
+//f.store_var(gold)
 ```
