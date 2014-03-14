@@ -12,8 +12,8 @@ __Since official wiki has been moved to Github, I'm removing all duplicated cont
 
 | [[/icons/download.png]] | [[/icons/tutorial.png]] | [[/icons/reference.png]] | [[/icons/repeat.png]] | [[/icons/nuclear.png]] | [[/icons/columns.png]] | [[/icons/star.png]] | [[/icons/list.png]] |
 |:---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
-| [[Downloads]] | [[Tutorials]] |  [[Script Reference]] | [[Pipeline]] | [[Engine Hacker]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
-
+| [[Downloads]] | [[Tutorials]] |  [[How To]] | [[Pipeline]] | [[Engine Hacker]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
+|   |   |  All you tiny how to questions... |  |  |  |  |  |
 
 ***
 <!-- Switch Languages: [中文](Godot中文Wiki)-->
