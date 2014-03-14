@@ -9,3 +9,15 @@
 * [[Godot Coding Style Guide]]
 
 ###Under the Hood
+
+####Back to basics
+
+* [[String]]
+* [[Containers]]
+
+####Signals
+
+####Binding
+
+####Modules
+
