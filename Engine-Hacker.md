@@ -2,10 +2,9 @@
 
 ####Building Guides
 
-* [[Build on windows with MinGW]]
+* [[Building Godot from Source on Windows with MinGW]]
 
 ####Godot Coding Style Guide
 
 ###Under the Hood
-
 
