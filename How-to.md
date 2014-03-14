@@ -6,6 +6,7 @@
 var orig = get_node("SomeNode")
 var copy = orig.duplicate()
 add_child(copy) // copied node has to be add to scene tree manually
+```
 
 * **How to use JSON in GDScript**
 
@@ -14,3 +15,4 @@ var d={}
 var err = d.parse_json(json_string)
 if (err!=OK):
     print("error parsing json")
+```
