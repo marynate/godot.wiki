@@ -6,7 +6,6 @@
 
 ####Style Guide
 
-* [[Godot C++ Style Guide]]
+* [[Godot Coding Style Guide]]
 
 ###Under the Hood
-
