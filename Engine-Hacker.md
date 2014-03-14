@@ -4,7 +4,9 @@
 
 * [[Building Godot from Source on Windows with MinGW]]
 
-####Godot Coding Style Guide
+####Style Guide
+
+* [[Godot C++ Style Guide]]
 
 ###Under the Hood
 
