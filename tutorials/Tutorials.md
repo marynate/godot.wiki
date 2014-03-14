@@ -1,6 +1,8 @@
 <a name="official" />
 ### Official Tutorials
 
+Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
+<!--
 ####  Basic (Step by Step)
 
  1.  [[ Scenes and Nodes ]]
@@ -41,6 +43,7 @@
  * [[Editor Scene Loader]] - Writing a scene format loader.
  * [[Editor 3D Import]] - Writing a script for customizing imported 3D scenes.
 
+-->
 
 <a name="community" />
 ### Community Tutorials
