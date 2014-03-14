@@ -10,10 +10,14 @@ Official wiki: [Official Godot Wiki on Github](https://github.com/okamstudio/god
 
 __Since official wiki has been moved to Github, I'm removing all duplicated content here...__
 
-| [[/icons/download.png]] | [[/icons/tutorial.png]] | [[/icons/reference.png]] | [[/icons/repeat.png]] | [[/icons/nuclear.png]] | [[/icons/columns.png]] | [[/icons/star.png]] | [[/icons/list.png]] |
-|:---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
-| [[Downloads]] | [[Tutorials]] |  [[How To]] | [[Pipeline]] | [[Engine Hacker]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
-|   |   |  All you tiny how to questions... |  |  |  |  |  |
+<!-- 
+[[/icons/repeat.png]]
+[[Pipeline]] 
+-->
+| [[/icons/download.png]] | [[/icons/tutorial.png]] | [[/icons/reference.png]] | [[/icons/nuclear.png]] | [[/icons/columns.png]] | [[/icons/star.png]] | [[/icons/list.png]] |
+|:---: | :---: | :---: | :---: | :---: | :---: |:---:|
+| [[Downloads]] | [[Tutorials]] |  [[How To]] | [[Engine Hacker]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
+|   |   |  _All you tiny diny how to questions..._ |  |  |  |  |
 
 ***
 <!-- Switch Languages: [中文](Godot中文Wiki)-->
