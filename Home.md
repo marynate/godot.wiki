@@ -8,10 +8,11 @@ Welcome to the Godot Engine unofficial wiki. The aim of these pages is to provid
 
 Official wiki: [Official Godot Wiki on Github](https://github.com/okamstudio/godot/wiki)
 
+__Since official wiki has been moved to Github, I'm removing all duplicated content here...__
 
 | [[/icons/download.png]] | [[/icons/tutorial.png]] | [[/icons/reference.png]] | [[/icons/repeat.png]] | [[/icons/nuclear.png]] | [[/icons/columns.png]] | [[/icons/star.png]] | [[/icons/list.png]] |
 |:---: | :---: | :---: | :---: | :---: | :---: | :---: |:---:|
-| [[Downloads]] | [[Tutorials]] |  [[Script Reference]] | [[Pipeline]] | [[Advanced Topics]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
+| [[Downloads]] | [[Tutorials]] |  [[Script Reference]] | [[Pipeline]] | [[Engine Hacker]] | [[Scripts DB]] | [[Made with Godot]] | [[FAQ]] |
 
 
 ***
