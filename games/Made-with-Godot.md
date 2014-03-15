@@ -1,6 +1,10 @@
 <a name="commercial" />
 ### Commercial Games
-_List commercial games made with Godot Engine_
+
+* [Anthill](http://anthillgame.com/) by [Image & Form](http://imageform.se/), [_Download_](https://play.google.com/store/apps/details?id=com.thumbstargames.anthillfree)
+
+* [Foosball - Goal Crusaders](http://metegol.yuisy.com/) by [Yuisy](http://yuisy.com/), [_Download_](https://play.google.com/store/apps/details?id=com.cmd.puragarra)
+
 
 <a name="official" />
 ### Official Demos
