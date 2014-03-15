@@ -1,4 +1,3 @@
-
 #### Required resources
 
 * Minimalist GNU for Windows (MinGW)
@@ -21,7 +20,7 @@ https://github.com/okamstudio/godot/
 #####Install MinGW
 Go to the MinGW site and choose either "Toolchains targeting Win32" or "Toolchains targeting Win64" with the choice being whether you want a 32 or 64 bit compiler.  Then within either of those go into "Personal Builds" and then go into "mingw-builds" and then choose "4.8.2," "threads-win32" then either "sjlj" if in Win32 OR "seh" if Win64. Get the latest 7z archive and use 7-zip to unzip it somewhere on your hard drive like "C:\" (all the files are in a common folder so it won't spray your root of the drive). The following paths assume you have placed the unarchived files in "C:\"
  
-_* seh exceptions are faster and produce smaller executables than sjlj exceptions do but because of a patent only 64 bit builds can freely use seh.  On 32 bit systems sjlj does not violate the patent.  On Windows 32 bit avoid dwarf exceptions as they have issues interacting with various Windows components._
+*seh exceptions are faster and produce smaller executables than sjlj exceptions do but because of a patent only 64 bit builds can freely use seh.  On 32 bit systems sjlj does not violate the patent.  On Windows 32 bit avoid dwarf exceptions as they have issues interacting with various Windows components.*
  
 #####Install Python and SCons
 Install Python 2.7.6 32 bit (x86) to its default location (C:\Python27\) and install SCons (the Godot build program)
@@ -47,7 +46,7 @@ strip bin\godot.exe
  
 to make the executable smaller.
  
-_* There are three targets for building: release, release_debug, and the default, debug.  Debug produces very large executables (like 140MB) because all the debugging symbols are included, release produces a small executable but does not do some necessary checks that keep that from crashing with 2D projects, and release_debug produces a fairly small executable which does checking that avoid the application crashes of release._
+*There are three targets for building: release, release_debug, and the default, debug.  Debug produces very large executables (like 140MB) because all the debugging symbols are included, release produces a small executable but does not do some necessary checks that keep that from crashing with 2D projects, and release_debug produces a fairly small executable which does checking that avoid the application crashes of release.*
  
 ####Use your self-compiled Godot
  
