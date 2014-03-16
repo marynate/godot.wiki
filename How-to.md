@@ -31,5 +31,9 @@ f.store_var(5) # store a number
 f.store_var("some gold") # store a string
 f.store_var(gold) # store a variable
 f.store_line("gold="+str(gold)) # store a line
+```
 
+* **How to set a function's parameter default**
+```python
+func my_function(my_param="default value"):
 ```
