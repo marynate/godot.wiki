@@ -37,3 +37,14 @@ f.store_line("gold="+str(gold)) # store a line
 ```python
 func my_function(my_param="default value"):
 ```
+
+* **How to display fps**
+```python
+extends Label # attach me to a label
+
+func _ready():
+	set_process(true)
+
+func _process(d):
+	set_text(str(OS.get_frames_per_second()))
+```
