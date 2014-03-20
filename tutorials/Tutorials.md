@@ -50,4 +50,5 @@ Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
 
 #### Video Tutorials
 
+* [Building a Space Shooter](https://www.youtube.com/watch?v=c-x_sJVJQRQ) by [Calum Knott](http://calumk.com/SpaceShooter/)
 * [Godot Vídeotutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
