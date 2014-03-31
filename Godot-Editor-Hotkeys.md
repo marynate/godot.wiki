@@ -16,14 +16,14 @@
 |Orbit| MMB | ... |
 |Zoom | Ctrl + MMB; Or scroll-wheel | ... |
 
-###### Default (Navigation Scheme: Maya)
+###### Maya Style (Navigation Scheme: Maya)
 |     | Win | Mac |
 |:----|:---:|:---:|
 |Pan  | Alt + MMB | ... |
 |Orbit| Alt + LMB | ... |
 |Zoom | Alt + RMB | ... |
 
-###### Default (Navigation Scheme: Modo)
+###### Modo Style (Navigation Scheme: Modo)
 |     | Win | Mac |
 |:----|:---:|:---:|
 |Pan  | Alt + Shift + LMB | ... |
