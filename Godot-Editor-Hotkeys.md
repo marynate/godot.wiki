@@ -15,6 +15,13 @@
 |Orbit| Middle click and drag | ... |
 |Zoom | Ctrl + Middle click and drag; Or scroll-wheel | ... |
 
+###### Transform Operation
+|     | Win | Mac |
+|:----|:---:|:---:|
+|Switch between X/Y/Z/View base transformation| Left click, then Middle click | ... |
+|Cancel current transform operation | Right click | ... |
+
+
 ###### Switch View
 |     | Win | Mac |
 |:----|:---:|:---:|
