@@ -9,11 +9,26 @@
 
 ####3D Viewport
 
+###### Default (Navigation Scheme: Godot)
 |     | Win | Mac |
 |:----|:---:|:---:|
-|Pan  | Shift + Middle click and drag | ... |
-|Orbit| Middle click and drag | ... |
-|Zoom | Ctrl + Middle click and drag; Or scroll-wheel | ... |
+|Pan  | Shift + MMB | ... |
+|Orbit| MMB | ... |
+|Zoom | Ctrl + MMB; Or scroll-wheel | ... |
+
+###### Default (Navigation Scheme: Maya)
+|     | Win | Mac |
+|:----|:---:|:---:|
+|Pan  | Alt + MMB | ... |
+|Orbit| Alt + LMB | ... |
+|Zoom | Alt + RMB | ... |
+
+###### Default (Navigation Scheme: Modo)
+|     | Win | Mac |
+|:----|:---:|:---:|
+|Pan  | Alt + Shift + LMB | ... |
+|Orbit| Alt + LMB | ... |
+|Zoom | Alt + Ctrl + LMB | ... |
 
 ###### Transform Operation
 |     | Win | Mac |
