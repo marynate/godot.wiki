@@ -50,5 +50,7 @@ Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
 
 #### Video Tutorials
 
+* [Making a Simple Plugin](https://www.youtube.com/watch?feature=player_embedded&v=umAHiKojdIc) by [Calum Knott](http://calumk.com/blog/Making%20a%20plugin%20for%20Godot/)
+
 * [Building a Space Shooter](https://www.youtube.com/watch?v=c-x_sJVJQRQ) by [Calum Knott](http://calumk.com/SpaceShooter/)
 * [Godot Vídeotutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
