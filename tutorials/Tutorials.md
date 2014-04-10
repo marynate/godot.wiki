@@ -47,7 +47,7 @@ Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
 
 <a name="community" />
 ### Community Tutorials
-
+* [TileMap] (https://github.com/marynate/godot/wiki/TileMap-tutorial) by laverneth
 #### Video Tutorials
 
 * [Scenes & Nodes](https://www.youtube.com/watch?v=WmY4VqBSRO4) by MrSubspacegames
