@@ -25,12 +25,37 @@ var a =[[1,2],[3,4]]
 
 * **How to save data to file system**
 ```python
+var gold = 150 # I have lots of gold!
 var f = File.new()
-var err=f.open("user://some_data_file",File.WRITE)
-f.store_var(5) # store a number
-f.store_var("some gold") # store a string
+var err=f.open("user://some_data_file",File.WRITE) #TODO: handle errors and such!
+# Note: You could probably just use store_var() for many purposes
+f.store_8(5) # store an integer
+f.store_string("some gold") # store a string
 f.store_var(gold) # store a variable
 f.store_line("gold="+str(gold)) # store a line
+f.close() # we're done writing data, close the file
+```
+
+* **How to load data from file system**
+```python
+var my_num
+var my_string
+var my_gold
+var save_file = "user://some_data_file"
+var f = File.new()
+if f.file_exists(save_file): # check if the file exists
+	f.open(save_file, File.READ) # try opening it with read access
+	if f.is_open(): # we opened it, let's read some data!
+		my_num = f.get_8() # retrieve the number
+		my_string = f.get_string() # retrieve the string
+		my_gold = f.get_var() # retrieve the gold variable
+		my_line = f.get_line()
+		f.close() # data's all here, close the file
+		print("Data loaded.") # debug message
+	else: # failed to open the file - maybe a permission issue?
+		print("Unable to read file!")
+else: # file doesn't exist, probably set vars to some defaults, etc.
+	print("File does not exist.")
 ```
 
 * **How to set a function's parameter default**
