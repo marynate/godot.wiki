@@ -73,3 +73,13 @@ func _ready():
 func _process(d):
 	set_text(str(OS.get_frames_per_second()))
 ```
+
+* **How to set a global variable**
+```python
+Globals.set("my_global", 6)
+```
+
+* **How to get a global variable**
+```python
+print ( Globals.get("my_global") )
+```
