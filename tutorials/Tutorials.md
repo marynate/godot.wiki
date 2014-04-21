@@ -64,4 +64,6 @@ Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
 
 * [Building a 3D Game - Part 2](https://www.youtube.com/watch?v=a9zomlVEbbY) by [Calum Knott](http://calumk.com/blog/Building%20a%203D%20game%20in%20Godot/)
 
-* [Godot Vídeotutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
+* [Fading Credits](https://www.youtube.com/watch?v=MbhsK5oa0yw) by [Dana Olson](http://www.shineuponthee.com/)
+
+* [Godot Vídeo Tutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
