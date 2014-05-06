@@ -83,3 +83,8 @@ Globals.set("my_global", 6)
 ```python
 print ( Globals.get("my_global") )
 ```
+
+* **How to quit the game**
+```python
+get_scene().quit()
+```
