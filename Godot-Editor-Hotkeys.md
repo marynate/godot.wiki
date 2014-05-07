@@ -45,7 +45,15 @@
 |Right View | Numpad 3|
 |Top View   | Numpad 7|
 
-### Scene Editing
+### 2D Editor
+
+#### Generic Editing
+
+|     | Win | Mac |
+|:----|:---:|:---:|
+| Change Pivot  | press and hold V after start moving 2d node with pivot |
+
+### 3D Editor
 
 #### Edit Mode
 
