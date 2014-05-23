@@ -20,7 +20,7 @@ __Since official wiki has been moved to Github, I'm removing all duplicated cont
 
 
 ***
-<!-- Switch Languages: [中文](Godot中文Wiki)-->
+Switch Languages: [中文](Godot中文Wiki)
 ***
 
 _Icons on this page: [Freecns](http://freecns.yanlu.de/) by [Yannick Lung](www.yanlu.de)._
