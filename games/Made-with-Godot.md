@@ -13,6 +13,8 @@ _List official provided demos_
 <a name="community" />
 ### Community Games and Demos
 
+* [Checkers] (https://github.com/jonyrock/Checkers) by jonyrock
+
 * [Kotobani](https://sammyf.github.io/kotobani/) by [sammyF](http://www.cosmic-bandito.com) (GPLv3 license)
 
 * [Poppy Balloon](http://www.godotengine.org/forum/viewtopic.php?f=8&t=32) by [calumk](http://calumk.com), [_Download_](http://calumk.com/PoppyBalloon/) (Credits: _Font by [Kenney](http://kenney.nl)_)
