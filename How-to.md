@@ -74,7 +74,8 @@ func _process(d):
 	set_text(str(OS.get_frames_per_second()))
 ```
 
-* **How to set a global variable**
+* **How to draw a polygon and its points with an outline**
+Title needs simplification of some sort.
 ```python
 
 func _drawPolygon(pointArray):
