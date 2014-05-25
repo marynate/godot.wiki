@@ -76,6 +76,41 @@ func _process(d):
 
 * **How to set a global variable**
 ```python
+
+func _drawPolygon(pointArray):
+	var i = 1;
+	var colors = [Color(0.5,0.5,0.5), Color(0.5,0.5,0.5), Color(0.5,0.5,0.5), Color(0.5,0.5,0.5)];
+	var uvs = [];
+	var prevpoint = null;
+	
+	#Fill the polygon shape
+	draw_polygon(pointArray, colors, uvs);
+	
+	#Then draw a circle at each point, and then lines between them
+	for p in pointArray: #for each point as "p" in the array points
+	
+		draw_circle(p, 10, Color(1,1,1)); #Draw a circle at the point, with a radius of 10 and the color white
+		
+		#Check if this point was the first point, if it isn't, 
+		#then draw a line from the previous point to this point
+		if prevpoint != null:
+			draw_line(prevpoint, p, Color(1,1,1),5)
+			prevpoint = p;
+			#^^set the prevpoint for the next loop
+		else:
+			prevpoint = p;
+			
+		#check if the loop has reached the last point,
+		#then draw a line from the last point to the first point (points[0]
+		if i == points.size():
+			draw_line(p, pointArray[0], Color(1,1,1),5)
+			print("array end");
+			#Just to make sure we got all the way trough :)
+		i+=1;
+		#now increase the interval in order to keep checking if we're at then end of the array
+```
+* **How to set a global variable**
+```python
 Globals.set("my_global", 6)
 ```
 
