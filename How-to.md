@@ -75,12 +75,15 @@ func _process(d):
 ```
 
 * **How to draw a polygon and its points with an outline**
-Title needs simplification of some sort.
 ```python
-
 func _drawPolygon(pointArray):
 	var i = 1;
-	var colors = [Color(0.5,0.5,0.5), Color(0.5,0.5,0.5), Color(0.5,0.5,0.5), Color(0.5,0.5,0.5)];
+	var colors = [
+	Color(0.5,0.5,0.5),
+	Color(0.5,0.5,0.5), 
+	Color(0.5,0.5,0.5), 
+	Color(0.5,0.5,0.5)
+	];
 	var uvs = [];
 	var prevpoint = null;
 	
@@ -90,7 +93,9 @@ func _drawPolygon(pointArray):
 	#Then draw a circle at each point, and then lines between them
 	for p in pointArray: #for each point as "p" in the array points
 	
-		draw_circle(p, 10, Color(1,1,1)); #Draw a circle at the point, with a radius of 10 and the color white
+		draw_circle(p, 10, Color(1,1,1)); 
+		#Draw a circle at the point, with a radius of 
+		#10 and the color white
 		
 		#Check if this point was the first point, if it isn't, 
 		#then draw a line from the previous point to this point
@@ -108,7 +113,8 @@ func _drawPolygon(pointArray):
 			print("array end");
 			#Just to make sure we got all the way trough :)
 		i+=1;
-		#now increase the interval in order to keep checking if we're at then end of the array
+		#now increase the interval in order to keep checking if 
+		#we're at then end of the array
 ```
 * **How to set a global variable**
 ```python
