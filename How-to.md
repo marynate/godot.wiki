@@ -130,3 +130,8 @@ print ( Globals.get("my_global") )
 ```python
 get_scene().quit()
 ```
+
+* **How to change label font color**
+```python
+label.add_color_override("font_color", <desired_color>)
+```
