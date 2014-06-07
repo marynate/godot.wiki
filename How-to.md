@@ -135,3 +135,30 @@ get_scene().quit()
 ```python
 label.add_color_override("font_color", <desired_color>)
 ```
+
+* **How to get mouse click position**
+You can get mouse click position in _process or _input:
+
+use _process:
+```python
+func _ready():
+	set_process(true)	
+
+func _process(delta):
+	if (Input.is_mouse_button_pressed(1)):
+		print("Lect click: ", Input.get_mouse_pos())
+	if (Input.is_mouse_button_pressed(2)):
+		print("Right click: ", Input.get_mouse_pos())
+	if (Input.is_mouse_button_pressed(3)):
+		print("Middle click: ", Input.get_mouse_pos())	
+```
+
+use _input:
+```python
+func _ready():	
+	set_process_input(true)
+
+func _input(ev):
+	if (ev.type == InputEvent.MOUSE_BUTTON):
+		print("Mouse event:", ev.pos)
+```
