@@ -162,3 +162,24 @@ func _input(ev):
 	if (ev.type == InputEvent.MOUSE_BUTTON):
 		print("Mouse event:", ev.pos)
 ```
+
+* **How to check if a directory exist**
+```python
+
+# Checking if a directory exist in resource data directory
+var res_dir = Directory.new()
+if ( res_dir.dir_exists("res://my_dir") ):
+	print("res://my_dir exist!")
+
+# Checking if a directory exist in user data directory
+var user_dir = Directory.new()
+user_dir.open("user://")
+if ( user_dir.dir_exists("user://my_dir") ):
+	print("user://my_dir exist!")
+
+# Checking if a directory exist in file system
+var fs_dir = Directory.new()
+fs_dir.open("")
+if ( fs_dir.dir_exists("c:\\Windows") ): # guilty as charged -- marynate
+	print("c:\\Windows exist!")
+```
