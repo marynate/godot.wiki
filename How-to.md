@@ -136,7 +136,7 @@ get_scene().quit()
 label.add_color_override("font_color", <desired_color>)
 ```
 
-* **How to get mouse click position**
+* **How to get mouse click position**  
 You can get mouse click position in _process or _input:
 
 use _process:
