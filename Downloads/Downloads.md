@@ -3,7 +3,7 @@
 
 Latest builds:
 
-http://www.godotengine.org/wp/?page_id=51
+http://www.godotengine.org/wp/?page_id=51 (recommended)
 
 or
 
