@@ -3,6 +3,10 @@
 
 Latest builds:
 
+http://www.godotengine.org/wp/?page_id=51
+
+or
+
 https://sourceforge.net/projects/godotengine/files/Builds/official/
 
 ### Un-Official Builds
