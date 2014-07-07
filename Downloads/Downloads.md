@@ -3,16 +3,13 @@
 
 Latest builds:
 
-#### Executables:
+https://sourceforge.net/projects/godotengine/files/Builds/official/
+
+### Un-Official Builds
+
+https://sourceforge.net/projects/godotengine/files/Builds/marynate/
 
 
-*  [Mac OSX 32 bits.](http://www.godotengine.org/builds/release/GodotOSX32.zip)
-*  [Windows 32 bits.](http://www.godotengine.org/builds/release/godot_win32.exe)
-*  [Windows 64 bits.](http://www.godotengine.org/builds/release/godot_win64.exe) 
-*  [Linux X11, 64 bits.](http://www.godotengine.org/builds/release/godot_x11.64)
-*  [Linux Server (Headless), 64 bits.](http://www.godotengine.org/builds/release/godot_server.64)
-
-**NOTICE:** iOS deployment target will be available the coming weeks.
 
 **NOTICE:** Godot requires at least OpenGL 2.1 support to run the editor; older Intel GPUs might not work.
 
