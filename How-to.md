@@ -183,3 +183,16 @@ fs_dir.open("")
 if ( fs_dir.dir_exists("c:\\Windows") ): # guilty as charged -- marynate
 	print("c:\\Windows exist!")
 ```
+
+* **How to check data type**
+```python
+
+var a_var = 1
+
+var type = typeof(a)
+if (type==TYPE_INT):
+	print("it's an int")
+else if (type==TYPE_REAL):
+	print("it's a float")
+
+```
