@@ -189,11 +189,11 @@ if ( fs_dir.dir_exists("c:\\Windows") ): # guilty as charged -- marynate
 
 var a_var = 1
 
-var type = typeof(a)
+var type = typeof(a_var)
 
 if (type==TYPE_INT):
 	print("it's an int")
-else if (type==TYPE_REAL):
+elif (type==TYPE_REAL):
 	print("it's a float")
 
 ```
