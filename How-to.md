@@ -136,6 +136,16 @@ get_scene().quit()
 label.add_color_override("font_color", <desired_color>)
 ```
 
+* **How to hide the mouse cursor**
+```python
+Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+```
+
+* **How to show the mouse cursor**
+```python
+Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+```
+
 * **How to get mouse click position**  
 You can get mouse click position in _process or _input:
 
