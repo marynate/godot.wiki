@@ -146,6 +146,22 @@ Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
 Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 ```
 
+
+* **How to use a PNG image as mouse cursor**
+```python
+func _ready():
+	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	var cursor = load("res://cursor.png")
+	VisualServer.cursor_set_texture(cursor,Vector2(0,0),0)
+	VisualServer.cursor_set_visible(true, 0)
+	set_process_input(true)
+
+func _input(ev):
+	if (ev.type == InputEvent.MOUSE_MOTION):
+		VisualServer.cursor_set_pos(ev.pos,0)
+```
+
+
 * **How to get mouse click position**  
 You can get mouse click position in _process or _input:
 
