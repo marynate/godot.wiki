@@ -172,7 +172,7 @@ func _ready():
 
 func _process(delta):
 	if (Input.is_mouse_button_pressed(1)):
-		print("Lect click: ", Input.get_mouse_pos())
+		print("Left click: ", Input.get_mouse_pos())
 	if (Input.is_mouse_button_pressed(2)):
 		print("Right click: ", Input.get_mouse_pos())
 	if (Input.is_mouse_button_pressed(3)):
