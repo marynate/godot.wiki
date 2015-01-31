@@ -67,3 +67,7 @@ Please visit [official wiki](https://github.com/okamstudio/godot/wiki)
 * [Fading Credits](https://www.youtube.com/watch?v=MbhsK5oa0yw) by [Dana Olson](http://www.shineuponthee.com/)
 
 * [Godot Vídeo Tutorials \[Spanish\] \[Español\]](http://danibishop.com/video-tutorial-godot-hola-mundo-exportacion/) by Dani Ramírez
+
+* [Godot Engine: Roll A Ball](https://www.youtube.com/playlist?list=PL7QMjM3iM3C-m4AiE5gDuMJOJWssfV3Bb) by [Kwesi Davis]
+
+* [Godot Engine - Tutorial Series](https://www.youtube.com/playlist?list=PLPI26-KXCXpBtZGRJizz0cvU88nXB-G14) by [Andreas Esau]
