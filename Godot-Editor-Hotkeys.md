@@ -1,13 +1,12 @@
-<a name="scene_nav" />
 ### Scene Navigation
 
-####2D Viewport
+#### 2D Viewport
 |     | Win | Mac |
 |:----|:---:|:---:|
 |Pan  | Middle click and drag or Spacebar + Left click and drag | ... |
 |Zoom | Scroll-wheel | ... |
 
-####3D Viewport
+#### 3D Viewport
 
 ###### Default (Navigation Scheme: Godot)
 |     | Win | Mac |
@@ -80,7 +79,7 @@
 | Play Custom Scene | Shift + Ctrl + F5 |
 
 
-###Script Editor
+### Script Editor
 
 |     | Win | Mac |
 |:----|:---:|:---:|
@@ -91,14 +90,14 @@
 | Switch Script Tab | Alt + 1~9 |
 | Complete Symbol / Intelllisense | Ctrl + Space |
 
-###Animation Editor
+### Animation Editor
 
 |     | Win | Mac |
 |:----|:---:|:---:|
 | Duplicate selected key | Ctrl + D |
 
 
-###Scene List view
+### Scene List view
 
 |     | Win | Mac |
 |:----|:---:|:---:|
