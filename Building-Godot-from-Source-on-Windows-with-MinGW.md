@@ -57,7 +57,10 @@ Alternatively, **if using MSYS2**, open the MSYS mingw prompt for your chosen ar
  
 Build Godot with SCons by executing the following command in your prompt:
  
-`scons platform=windows target=release_debug use_mingw=true [bits=32/64] [tools=on/off]`
+`scons [-j6] platform=windows target=release_debug use_mingw=true [bits=32/64] [tools=on/off]`
+
+If you installed “Pywin32 Python Extension” you can append the `-j` command to instruct SCons to run parallel builds. According to the official godot wiki
+>  it is OK to have at least as many threads compiling Godot as you have cores in your CPU, if not one or two more.
  
 After building Godot do:
  
